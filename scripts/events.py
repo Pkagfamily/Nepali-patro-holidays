@@ -283,7 +283,7 @@ def collect():
                     "city": city,
                     "price": price(o),
                     "category": category(name, desc),
-                    "desc": desc[:300],
+                    "desc": desc if len(desc) <= 300 else desc[:300].rsplit(" ", 1)[0] + "…",
                     "url": str(link)[:300],
                     "sources": [src],
                 }
