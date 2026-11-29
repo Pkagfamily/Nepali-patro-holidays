@@ -41,17 +41,24 @@ CLOSED = ("approval required", "invite only", "invitation only", "by invitation"
 TRIPS = ("trek", "hike", "hiking", "trip", "tour package", "night 3 days", "nights")
 
 CATS = [
-    ("Music", ("concert", "live", "music", "band", "dj", "gig", "festival ft", "tour", "acoustic", "salsa", "dance night")),
-    ("Expo & fairs", ("expo", "fair", "exhibition hall", "mela", "trade show", "bazaar", "market", "sale")),
-    ("Art & culture", ("art", "gallery", "exhibition", "theatre", "theater", "film", "literature", "poetry", "book", "heritage",
-                       "jatra", "photo", "museum", "classical")),
-    ("Food & drink", ("food", "beer", "wine", "coffee", "brunch", "tasting", "momo")),
-    ("Sports & fitness", ("run", "marathon", "cricket", "football", "futsal", "fight", "boxing", "muay", "yoga", "fitness",
-                          "cycling", "skate", "match")),
-    ("Talks & tech", ("conference", "summit", "workshop", "meetup", "talk", "seminar", "devfest", "hackathon", "buildathon",
-                      "conf", "aws", "community day", "startup", "launch")),
-    ("Family & kids", ("kids", "children", "family", "carnival", "school")),
+    ("Expo & fairs", ("expo", "fair", "mela", "trade show", "bazaar", "flea market", "market", "exhibition hall", "fest 20")),
+    ("Sports & fitness", ("run", "race", "daud", "marathon", "cricket", "football", "futsal", "fight", "boxing", "muay", "yoga",
+                          "fitness", "cycling", "skate", "skateboarding", "match", "games")),
+    ("Music", ("concert", "live", "music", "band", "dj", "gig", "orchestra", "karaoke", "salsa", "dance", "rave", "tour",
+               "bollywood night", "classical")),
+    ("Food & drink", ("food", "momo", "beer", "wine", "coffee", "brunch", "tasting", "sip")),
+    ("Art & culture", ("art", "gallery", "exhibition", "theatre", "theater", "drama", "film", "movie", "screening", "literature",
+                       "poetry", "book", "heritage", "jatra", "photo", "museum", "comedy", "standup", "improv", "storytelling",
+                       "painting", "doodling", "workshop")),
+    ("Talks & tech", ("conference", "summit", "meetup", "talk", "seminar", "devfest", "hackathon", "buildathon", "conf", "aws",
+                      "community day", "startup", "launch", "trivia")),
+    ("Family & kids", ("kids", "children", "family", "carnival")),
 ]
+
+
+def has(words, s):
+    """Whole-word match (so 'Chhorepatan' is not 'Patan')."""
+    return any(re.search(r"(?<![a-z])" + re.escape(w) + r"(?![a-z])", s) for w in words)
 
 
 def fetch(url):
@@ -128,11 +135,22 @@ def price(o):
 
 
 def category(name, desc):
-    s = f" {name} {desc} ".lower()
+    n = f" {name} ".lower()
+    for c, words in CATS:  # the name decides first, then the description
+        if has(words, n):
+            return c
+    d = f" {desc} ".lower()
     for c, words in CATS:
-        if any(w in s for w in words):
+        if has(words, d):
             return c
     return "Other"
+
+
+_STOP = {"the", "at", "by", "of", "and", "in", "a", "an", "with", "ft", "2026", "2027", "2083", "2084", "nepal", "kathmandu"}
+
+
+def tokens(name):
+    return {w for w in re.findall(r"[a-z0-9]+", name.lower().replace("coca-cola", "coke")) if w not in _STOP and len(w) > 2}
 
 
 def norm_key(name, day):
@@ -177,18 +195,19 @@ def collect():
                     else:
                         place_text += " " + str(l)
                 desc = re.sub(r"\s+", " ", text(o.get("description", "")))[:600]
-                hay = f" {name} {place_text} ".lower()
+                place = f" {venue} {place_text} ".lower()
+                hay = f" {name} {place} ".lower()
                 mode = str(o.get("eventAttendanceMode", "")).lower()
                 if "online" in mode and "mixed" not in mode:
                     continue
-                if any(w in hay for w in OUTSIDE) and not any(w in hay for w in VALLEY):
-                    continue
-                if not any(w in hay for w in VALLEY):
+                if has(OUTSIDE, place) or (has(OUTSIDE, f" {name} ".lower()) and not has(VALLEY, place)):
+                    continue  # the venue is outside the valley
+                if not has(VALLEY, hay):
                     continue
                 full = f" {name} {desc} ".lower()
                 if any(w in full for w in CLOSED):
                     continue
-                if any(w in f" {name} ".lower() for w in TRIPS):
+                if has(TRIPS, f" {name} ".lower()):
                     continue
                 status = str(o.get("eventStatus", "")).lower()
                 if "cancel" in status:
@@ -196,6 +215,14 @@ def collect():
                 day = start.date().isoformat()
                 k = norm_key(name, day)
                 ev = found.get(k)
+                if ev is None:  # same day and mostly the same words = the same event
+                    tk = tokens(name)
+                    for k2, e2 in found.items():
+                        if e2["start"][:10] == day:
+                            t2 = tokens(e2["title"])
+                            if tk and t2 and len(tk & t2) / len(tk | t2) >= 0.5:
+                                ev = e2
+                                break
                 link = o.get("url") or url
                 if isinstance(link, list):
                     link = link[0]
