@@ -38,46 +38,62 @@ VALLEY = ("kathmandu", "lalitpur", "patan", "bhaktapur", "kirtipur", "thamel", "
           "jawalakhel", "bhrikutimandap", "tripureshwor", "teku", "kalimati", "kalanki", "chabahil", "budhanilkantha", "godawari",
           "tokha", "swayambhu", "nagarkot", "dhulikhel", "chandragiri", "tinkune", "koteshwor", "satdobato", "lainchaur",
           "sinamangal", "gaushala", "kamaladi", "putalisadak", "bagbazar", "jamal", "basundhara", "mulpani", "kirtipur",
-          "suryabinayak", "thimi", "lagankhel", "ekantakuna", "bansbari", "tangal", "battisputali", "hattiban", "dhapasi")
+          "suryabinayak", "thimi", "thapathali", "anamnagar", "hadigaun", "kamalpokhari", "sundhara", "new road", "bhanimandal",
+          "kumaripati", "nakhipot", "kamalpokhari", "maitighar", "babarmahal", "baber mahal", "dillibazar", "gyaneshwor", "panipokhari",
+          "chhauni", "balaju", "gongabu", "samakhusi", "sitapaila", "nayabazar", "kapan", "jorpati", "gokarna", "sankhamul", "lagankhel", "ekantakuna", "bansbari", "tangal", "battisputali", "hattiban", "dhapasi")
 # Every event is tagged with its city so the app can filter (Kathmandu by default).
 # Other cities are checked before the valley because some place names
 # (e.g. Basundhara) exist in both.
 CITIES = [
-    ("Pokhara", ("pokhara", "lakeside", "chhorepatan", "damside", "sarangkot", "begnas", "phewa", "fewa", "lekhnath")),
+    ("Pokhara", ("pokhara", "lakeside", "chhorepatan", "damside", "sarangkot", "begnas", "phewa", "fewa")),
     ("Chitwan", ("chitwan", "sauraha", "bharatpur", "narayangarh", "narayangadh")),
-    ("Butwal & Lumbini", ("butwal", "bhairahawa", "siddharthanagar", "lumbini", "tansen", "palpa")),
-    ("Biratnagar & Dharan", ("biratnagar", "dharan", "itahari", "damak", "birtamod", "jhapa")),
-    ("Other cities", ("birgunj", "nepalgunj", "hetauda", "janakpur", "dang", "ghorahi", "tulsipur", "dhangadhi", "mahendranagar",
-                      "bandipur", "gorkha", "ilam", "surkhet", "bardiya")),
 ]
+# smaller cities keep their own name
+TOWNS = {"butwal": "Butwal", "bhairahawa": "Bhairahawa", "siddharthanagar": "Bhairahawa", "lumbini": "Lumbini", "tansen": "Tansen",
+         "biratnagar": "Biratnagar", "dharan": "Dharan", "itahari": "Itahari", "damak": "Damak", "birtamod": "Birtamod",
+         "birgunj": "Birgunj", "nepalgunj": "Nepalgunj", "hetauda": "Hetauda", "janakpur": "Janakpur", "janakpurdham": "Janakpur",
+         "ghorahi": "Dang", "tulsipur": "Dang", "dhangadhi": "Dhangadhi", "mahendranagar": "Mahendranagar", "bandipur": "Bandipur",
+         "gorkha": "Gorkha", "ilam": "Ilam", "surkhet": "Surkhet", "birendranagar": "Surkhet", "bardiya": "Bardiya",
+         }
 ONLINE = ("online", "virtual", "zoom")
 
 
-def city_of(*texts):
-    for t in texts:
-        if has(ONLINE, t) and not any(has(w, t) for _, w in CITIES) and not has(VALLEY, t):
-            return None
-        for c, words in CITIES:
-            if has(words, t):
-                return c
-        if has(VALLEY, t):
-            return "Kathmandu"
+def _town(t, valley=True):
+    for c, words in CITIES:
+        if has(words, t):
+            return c
+    for w, c in TOWNS.items():
+        if has((w,), t):
+            return c
+    if valley and has(VALLEY, t):
+        return "Kathmandu"
     return None
+
+
+def city_of(venue, title, address, desc):
+    """Venue name, then title; then a city outside the valley named in the
+    description (listing sites sometimes fill 'Kathmandu' as a default
+    address); then the address; then the description."""
+    if has(ONLINE, venue + title) and not _town(venue + title):
+        return None
+    return _town(venue) or _town(title) or _town(desc, valley=False) or _town(address) or _town(desc)
+
+
 CLOSED = ("approval required", "invite only", "invitation only", "by invitation", "members only", "member only", "private event",
           "closed event", "registration closed", "sold out", "staff only", "students of", "for employees", "delegates only",
           "only for", "pre-registered", "shortlisted")
 TRIPS = ("trek", "hike", "hiking", "trip", "tour package", "night 3 days", "nights")
 
 CATS = [
-    ("Expo & fairs", ("expo", "fair", "mela", "trade show", "bazaar", "flea market", "market", "exhibition hall", "fest 20")),
+    ("Expo & fairs", ("expo", "fair", "mela", "trade show", "bazaar", "flea market", "market", "christmas market", "thrift", "exhibition hall", "fest 20")),
     ("Sports & fitness", ("run", "race", "daud", "marathon", "cricket", "football", "futsal", "fight", "boxing", "muay", "yoga",
-                          "fitness", "cycling", "skate", "skateboarding", "match", "games")),
-    ("Music", ("concert", "live", "music", "band", "dj", "gig", "orchestra", "karaoke", "salsa", "dance", "rave", "tour",
+                          "fitness", "cycling", "skate", "skateboarding", "match", "tournament", "km", "5k", "10k", "21k")),
+    ("Music", ("concert", "live", "live music", "music", "singer", "sufi", "band", "dj", "gig", "orchestra", "karaoke", "salsa", "dance", "rave", "tour",
                "bollywood night", "classical")),
     ("Food & drink", ("food", "momo", "beer", "wine", "coffee", "brunch", "tasting", "sip")),
     ("Art & culture", ("art", "gallery", "exhibition", "theatre", "theater", "drama", "film", "movie", "screening", "literature",
                        "poetry", "book", "heritage", "jatra", "photo", "museum", "comedy", "standup", "improv", "storytelling",
-                       "painting", "doodling", "workshop")),
+                       "painting", "paint", "drawing", "draw", "doodling", "workshop", "projection mapping", "fan fest", "variety show", "drag", "open mic")),
     ("Talks & tech", ("conference", "summit", "meetup", "talk", "seminar", "devfest", "hackathon", "buildathon", "conf", "aws",
                       "community day", "startup", "launch", "trivia")),
     ("Family & kids", ("kids", "children", "family", "carnival")),
@@ -163,15 +179,14 @@ def price(o):
 
 
 def category(name, desc):
-    n = f" {name} ".lower()
-    for c, words in CATS:  # the name decides first, then the description
-        if has(words, n):
-            return c
-    d = f" {desc} ".lower()
+    """Words in the name count 5, words in the description 1; highest wins."""
+    n, d = f" {name} ".lower(), f" {desc} ".lower()
+    best, top = "Other", 0
     for c, words in CATS:
-        if has(words, d):
-            return c
-    return "Other"
+        sc = 5 * sum(1 for w in words if has((w,), n)) + sum(1 for w in words if has((w,), d))
+        if sc > top:
+            best, top = c, sc
+    return best
 
 
 _STOP = {"the", "at", "by", "of", "and", "in", "a", "an", "with", "ft", "2026", "2027", "2083", "2084", "nepal", "kathmandu"}
@@ -228,7 +243,7 @@ def collect():
                 mode = str(o.get("eventAttendanceMode", "")).lower()
                 if "online" in mode and "mixed" not in mode:
                     continue
-                city = city_of(place, f" {name} ".lower(), f" {desc} ".lower())
+                city = city_of(f" {venue} ".lower(), f" {name} ".lower(), f" {place_text} ".lower(), f" {desc} ".lower())
                 if not city:
                     continue  # online, or the place can't be told
                 full = f" {name} {desc} ".lower()
