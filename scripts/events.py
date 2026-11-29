@@ -1,7 +1,7 @@
 """Public events in and around Kathmandu, for the Nepali Patro "Events" page.
 
 Reads the schema.org event data that listing sites publish in their pages
-(katajaam.com, allevents.in), keeps only events that any member of the public
+(katajaam.com, allevents.in), tags each with its city, keeps only events that any member of the public
 can attend (free or with a ticket anyone can buy), in the Kathmandu Valley,
 in the next 60 days. Writes events.json. Runs every hour with the holiday robot.
 """
@@ -24,6 +24,12 @@ SOURCES = [
     ("katajaam", "https://katajaam.com/events/free-this-week"),
     ("katajaam", "https://katajaam.com/events/concerts"),
     ("katajaam", "https://katajaam.com/events/expos-kathmandu"),
+    ("katajaam", "https://katajaam.com/events"),
+    ("katajaam", "https://katajaam.com/events/this-weekend"),
+    ("katajaam", "https://katajaam.com/lalitpur"),
+    ("katajaam", "https://katajaam.com/bhaktapur"),
+    ("katajaam", "https://katajaam.com/pokhara"),
+    ("katajaam", "https://katajaam.com/dharan"),
     ("allevents", "https://allevents.in/kathmandu/all"),
 ]
 
@@ -33,8 +39,30 @@ VALLEY = ("kathmandu", "lalitpur", "patan", "bhaktapur", "kirtipur", "thamel", "
           "tokha", "swayambhu", "nagarkot", "dhulikhel", "chandragiri", "tinkune", "koteshwor", "satdobato", "lainchaur",
           "sinamangal", "gaushala", "kamaladi", "putalisadak", "bagbazar", "jamal", "basundhara", "mulpani", "kirtipur",
           "suryabinayak", "thimi", "lagankhel", "ekantakuna", "bansbari", "tangal", "battisputali", "hattiban", "dhapasi")
-OUTSIDE = ("pokhara", "butwal", "chitwan", "biratnagar", "dharan", "birgunj", "nepalgunj", "itahari", "hetauda", "janakpur",
-           "bhairahawa", "dang", "lumbini", "online", "virtual", "zoom")
+# Every event is tagged with its city so the app can filter (Kathmandu by default).
+# Other cities are checked before the valley because some place names
+# (e.g. Basundhara) exist in both.
+CITIES = [
+    ("Pokhara", ("pokhara", "lakeside", "chhorepatan", "damside", "sarangkot", "begnas", "phewa", "fewa", "lekhnath")),
+    ("Chitwan", ("chitwan", "sauraha", "bharatpur", "narayangarh", "narayangadh")),
+    ("Butwal & Lumbini", ("butwal", "bhairahawa", "siddharthanagar", "lumbini", "tansen", "palpa")),
+    ("Biratnagar & Dharan", ("biratnagar", "dharan", "itahari", "damak", "birtamod", "jhapa")),
+    ("Other cities", ("birgunj", "nepalgunj", "hetauda", "janakpur", "dang", "ghorahi", "tulsipur", "dhangadhi", "mahendranagar",
+                      "bandipur", "gorkha", "ilam", "surkhet", "bardiya")),
+]
+ONLINE = ("online", "virtual", "zoom")
+
+
+def city_of(*texts):
+    for t in texts:
+        if has(ONLINE, t) and not any(has(w, t) for _, w in CITIES) and not has(VALLEY, t):
+            return None
+        for c, words in CITIES:
+            if has(words, t):
+                return c
+        if has(VALLEY, t):
+            return "Kathmandu"
+    return None
 CLOSED = ("approval required", "invite only", "invitation only", "by invitation", "members only", "member only", "private event",
           "closed event", "registration closed", "sold out", "staff only", "students of", "for employees", "delegates only",
           "only for", "pre-registered", "shortlisted")
@@ -200,10 +228,9 @@ def collect():
                 mode = str(o.get("eventAttendanceMode", "")).lower()
                 if "online" in mode and "mixed" not in mode:
                     continue
-                if has(OUTSIDE, place) or (has(OUTSIDE, f" {name} ".lower()) and not has(VALLEY, place)):
-                    continue  # the venue is outside the valley
-                if not has(VALLEY, hay):
-                    continue
+                city = city_of(place, f" {name} ".lower(), f" {desc} ".lower())
+                if not city:
+                    continue  # online, or the place can't be told
                 full = f" {name} {desc} ".lower()
                 if any(w in full for w in CLOSED):
                     continue
@@ -238,6 +265,7 @@ def collect():
                     "end": end.isoformat(),
                     "timed": timed,
                     "venue": venue[:100],
+                    "city": city,
                     "price": price(o),
                     "category": category(name, desc),
                     "desc": desc[:300],
