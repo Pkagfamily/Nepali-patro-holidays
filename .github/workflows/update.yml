@@ -22,7 +22,9 @@ jobs:
           node-version: "22"
       - name: Check calendar for newly declared holidays
         run: python3 scripts/update.py
+      - name: Public events in Kathmandu
+        run: python3 scripts/events.py || true
       - name: Weekly heartbeat (keeps the schedule active)
         run: date -u +%G-W%V > checked.txt
       - name: Save changes (retries if another job saves at the same time)
-        run: scripts/save.sh holidays.json checked.txt status.txt
+        run: scripts/save.sh holidays.json checked.txt status.txt events.json
