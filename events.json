@@ -31,21 +31,6 @@
    ]
   },
   {
-   "title": "Handmade Concrete Tray Workshop at Manjari",
-   "start": "2026-11-28T11:00:00+05:45",
-   "end": "2026-11-29T13:00:00+05:45",
-   "timed": true,
-   "venue": "Manjari: The House of Arts, Banglamukhi Marg, Patan",
-   "city": "Kathmandu",
-   "price": "NPR 2,999",
-   "category": "Art & culture",
-   "desc": "A two-day hands-on workshop at Manjari: The House of Arts, Patan (Mangsir 12-13, 11 AM to 1 PM each day): make your own concrete trays for jewellery, candles and home corners. All tools and materials included, and you take your finished tray home. Rs 2,999. Seats are limited; DM or call/WhatsApp…",
-   "url": "https://katajaam.com/events/6Gs3xcL7J6CoU3AkoOJY",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
    "title": "15th European Union Film Festival Nepal 2026, Janakpur",
    "start": "2026-11-28T12:00:00+05:45",
    "end": "2026-11-29T19:00:00+05:45",
@@ -86,21 +71,6 @@
    "category": "Art & culture",
    "desc": "Runs Sunday, August 30, 2026 - Saturday, December 05, 2026. Gate Opens: 5:00 PM. Drama - Bir Ganesman Date: Bhadra 14 - Ashoj 14 Gate Opens: 5:00 PM Show Starts: 5:15 PM SHARP Saturday extra show at 1 PM Bir Ganeshman — a powerful theatrical portrayal of the life, struggle, and unwavering spirit of…",
    "url": "https://katajaam.com/events/thuprai_drama-bir-ganeshman",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Doodling at Taragaon Next, Boudha",
-   "start": "2026-11-29T10:00:00+05:45",
-   "end": "2026-11-29T10:00:00+05:45",
-   "timed": true,
-   "venue": "Taragaon Next, Boudha, Kathmandu",
-   "city": "Kathmandu",
-   "price": "NPR 300",
-   "category": "Art & culture",
-   "desc": "A day of doodling around Taragaon Next, the Boudha art space and museum. Sunday 29 November, 10 AM to 5:30 PM. Entry is the gallery fee: NPR 300, NPR 200 for students with ID. Part of Taragaon Next's November programme.",
-   "url": "https://katajaam.com/events/xuUPQltfh1LLTifAI00U",
    "sources": [
     "katajaam"
    ]
@@ -176,6 +146,21 @@
    "category": "Music",
    "desc": "A Sunday evening of salsa, bachata and kizomba at Busy Bee Cafe, Chaksibari Marg, Thamel, with music by AN'J. 7:30 PM onwards. Free entrance.",
    "url": "https://katajaam.com/events/4C87MfNPeiOA44ypR4xu",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Sunday Night Live Music at Shisha Lounge & Bar, Thamel",
+   "start": "2026-11-29T20:00:00+05:45",
+   "end": "2026-11-29T20:00:00+05:45",
+   "timed": true,
+   "venue": "Shisha Lounge and Bar, Thamel, Kathmandu",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Music",
+   "desc": "# Bikram Sambat takes the stage to bring you an amazing evening of music. ## Make your Sunday night unforgettable with live music, delicious food, refreshing cocktails and great vibes! ",
+   "url": "https://katajaam.com/events/E23JfBd4Qpfi0JDmJV0L",
    "sources": [
     "katajaam"
    ]
@@ -706,9 +691,9 @@
    ]
   },
   {
-   "title": "Social Frequency: The Rave at International Club + After Party at Sugar KTM",
+   "title": "Social Frequency: The Rave",
    "start": "2026-12-05T19:00:00+05:45",
-   "end": "2026-12-06T04:00:00+05:45",
+   "end": "2026-12-05T19:00:00+05:45",
    "timed": true,
    "venue": "International Club (hall), Sanepa, Lalitpur + After party: Sugar KTM, Thamel",
    "city": "Kathmandu",
@@ -1262,18 +1247,18 @@
   }
  ],
  "sources": [
-  "https://katajaam.com/events/near-me: 94 events in page data",
-  "https://katajaam.com/events/nepal: 94 events in page data",
-  "https://katajaam.com/events/free-this-week: 18 events in page data",
+  "https://katajaam.com/events/near-me: 95 events in page data",
+  "https://katajaam.com/events/nepal: 95 events in page data",
+  "https://katajaam.com/events/free-this-week: 19 events in page data",
   "https://katajaam.com/events/concerts: 24 events in page data",
   "https://katajaam.com/events/expos-kathmandu: 10 events in page data",
   "https://katajaam.com/events: 20 events in page data",
-  "https://katajaam.com/events/this-weekend: 12 events in page data",
+  "https://katajaam.com/events/this-weekend: 13 events in page data",
   "https://katajaam.com/lalitpur: 19 events in page data",
   "https://katajaam.com/bhaktapur: 2 events in page data",
   "https://katajaam.com/pokhara: 7 events in page data",
   "https://katajaam.com/dharan: 0 events in page data",
   "https://allevents.in/kathmandu/all: 0 events in page data"
  ],
- "updated": "2026-11-29 03:29 UTC"
+ "updated": "2026-11-29 10:34 UTC"
 }
