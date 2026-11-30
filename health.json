@@ -1,9 +1,9 @@
 {
- "checked": "2026-11-29T03:59:49Z",
+ "checked": "2026-11-30T04:34:13Z",
  "issues": [],
  "notes": [
   "watching 14 official holiday notices",
-  "app 1.7.0 download OK (57 MB)",
+  "app 1.8.0 download OK (57 MB)",
   "no expiring keys or tokens (robot uses GitHub's built-in token; app signing key valid to 2054)"
  ]
 }
