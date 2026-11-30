@@ -16,36 +16,6 @@
    ]
   },
   {
-   "title": "Drama - Bir Ganeshman",
-   "start": "2026-11-29T17:15:00+05:45",
-   "end": "2026-12-05T23:59:00+05:45",
-   "timed": true,
-   "venue": "Sarwanam Theatre, Kalika Marg, Kathmandu",
-   "city": "Kathmandu",
-   "price": "NPR 300",
-   "category": "Art & culture",
-   "desc": "Runs Sunday, August 30, 2026 - Saturday, December 05, 2026. Gate Opens: 5:00 PM. Drama - Bir Ganesman Date: Bhadra 14 - Ashoj 14 Gate Opens: 5:00 PM Show Starts: 5:15 PM SHARP Saturday extra show at 1 PM Bir Ganeshman — a powerful theatrical portrayal of the life, struggle, and unwavering spirit of…",
-   "url": "https://katajaam.com/events/thuprai_drama-bir-ganeshman",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Jamesy & Pariwartan Live at Chitwan Music Fest, Narayani Mahotsav",
-   "start": "2026-11-30T00:00:00+05:45",
-   "end": "2026-11-30T00:00:00+05:45",
-   "timed": false,
-   "venue": "Narayani Kinar (riverbank), Narayangarh, Chitwan",
-   "city": "Chitwan",
-   "price": "",
-   "category": "Music",
-   "desc": "The rapper Jamesy and the band Pariwartan play the Chitwan Music Fest Vol. 2 stage on the Narayani riverbank on Mangsir 14, 2083 (Mon 30 Nov), part of Red Rock Events' second Narayani Mahotsav (hot air balloon rides, food and 395+ stalls at the festival). Start time and entry price not announced…",
-   "url": "https://katajaam.com/events/4y0e3FnJFNH48ZUSTMGI",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
    "title": "Temple Run — Monday Run Club",
    "start": "2026-11-30T06:00:00+05:45",
    "end": "2026-11-30T06:00:00+05:45",
@@ -56,6 +26,21 @@
    "category": "Sports & fitness",
    "desc": "Temple Run's weekly Monday morning run from Salesberry Tower, Maharajgunj (opposite the American Embassy). Choose 5 km or 10 km among the temples and trees towards Budhanilkantha. Run flow on Temple Run's poster: 6:00 AM arrival and registration, 6:15 warm-up by the Nepal Police Academy, 6:30 run…",
    "url": "https://katajaam.com/events/slsarS0OjKtfJN5LjYIc",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Drama - Bir Ganeshman",
+   "start": "2026-11-30T17:15:00+05:45",
+   "end": "2026-12-05T23:59:00+05:45",
+   "timed": true,
+   "venue": "Sarwanam Theatre, Kalika Marg, Kathmandu",
+   "city": "Kathmandu",
+   "price": "NPR 300",
+   "category": "Art & culture",
+   "desc": "Runs Sunday, August 30, 2026 - Saturday, December 05, 2026. Gate Opens: 5:00 PM. Drama - Bir Ganesman Date: Bhadra 14 - Ashoj 14 Gate Opens: 5:00 PM Show Starts: 5:15 PM SHARP Saturday extra show at 1 PM Bir Ganeshman — a powerful theatrical portrayal of the life, struggle, and unwavering spirit of…",
+   "url": "https://katajaam.com/events/thuprai_drama-bir-ganeshman",
    "sources": [
     "katajaam"
    ]
@@ -931,21 +916,6 @@
    ]
   },
   {
-   "title": "EFS Fight Night 9: Muay Thai at Club NOVA",
-   "start": "2026-12-12T12:00:00+05:45",
-   "end": "2026-12-12T12:00:00+05:45",
-   "timed": true,
-   "venue": "Club NOVA, Thamel",
-   "city": "Kathmandu",
-   "price": "NPR 1,000",
-   "category": "Sports & fitness",
-   "desc": "EFS Fight Night 9 brings Muay Thai bouts to Club NOVA, Thamel. Doors open at 12:00 PM, the event ends at 8:00 PM. The boxing bouts were cancelled because of the ongoing 10th National Games (EFS update, 29 Nov); the Muay Thai card goes ahead. Sanctioned by WBC Muay Thai, organized with WBC Muay Thai…",
-   "url": "https://katajaam.com/events/oWKUIaBm7iLS3raM8UYH",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
    "title": "HunterHood",
    "start": "2026-12-12T14:00:00+05:45",
    "end": "2026-12-12T14:00:00+05:45",
@@ -1340,7 +1310,7 @@
   "https://katajaam.com/events/near-me: 102 events in page data",
   "https://katajaam.com/events/nepal: 102 events in page data",
   "https://katajaam.com/events/free-this-week: 19 events in page data",
-  "https://katajaam.com/events/concerts: 28 events in page data",
+  "https://katajaam.com/events/concerts: 29 events in page data",
   "https://katajaam.com/events/expos-kathmandu: 9 events in page data",
   "https://katajaam.com/events: 20 events in page data",
   "https://katajaam.com/events/this-weekend: 33 events in page data",
@@ -1350,5 +1320,5 @@
   "https://katajaam.com/dharan: 0 events in page data",
   "https://allevents.in/kathmandu/all: 0 events in page data"
  ],
- "updated": "2026-11-29 19:23 UTC"
+ "updated": "2026-11-30 02:00 UTC"
 }
