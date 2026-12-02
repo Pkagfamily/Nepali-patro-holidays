@@ -1,23 +1,8 @@
 {
  "events": [
   {
-   "title": "Content Creation for Business Owners: a Two-Day Workshop by Playbook",
-   "start": "2026-12-01T16:00:00+05:45",
-   "end": "2026-12-02T19:00:00+05:45",
-   "timed": true,
-   "venue": "Kupondol, Lalitpur",
-   "city": "Kathmandu",
-   "price": "NPR 4,000",
-   "category": "Art & culture",
-   "desc": "A two-day workshop for business owners by Playbook: how to use content to grow a business, reach more people and build a brand online, led by creators behind campaigns with 10M+ views. 20 seats. Tuesday 1 and Wednesday 2 December, 4 to 7 PM, Kupondol, Lalitpur (exact place shared after sign-up).…",
-   "url": "https://katajaam.com/events/ddUJQ16f3aaTzOXExuqu",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
    "title": "Drama - Bir Ganeshman",
-   "start": "2026-12-01T17:15:00+05:45",
+   "start": "2026-12-02T17:15:00+05:45",
    "end": "2026-12-05T23:59:00+05:45",
    "timed": true,
    "venue": "Sarwanam Theatre, Kalika Marg, Kathmandu",
@@ -31,91 +16,16 @@
    ]
   },
   {
-   "title": "Crochet Circle at Taragaon Next",
-   "start": "2026-12-02T15:00:00+05:45",
-   "end": "2026-12-02T15:00:00+05:45",
+   "title": "Wednesday Live Music Ft. Riddim Sons Band | Shisha Lounge & Bar",
+   "start": "2026-12-02T20:00:00+05:45",
+   "end": "2026-12-02T20:00:00+05:45",
    "timed": true,
-   "venue": "Taragaon Next, Boudha, Kathmandu",
+   "venue": "Shisha Lounge and Bar, Thamel, Kathmandu",
    "city": "Kathmandu",
    "price": "Free",
-   "category": "Other",
-   "desc": "Taragaon Next's weekly Crochet Circle: sit together, learn from each other and swap ideas in crochet, knitting and sewing. Wednesday 2 December from 3 PM at Taragaon Next, Boudha. Free entry; registration required.",
-   "url": "https://katajaam.com/events/IbdKaGGl07dUrCSWagVS",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Trivia Night Vol. 2: Bollywood at Feels, Jhamsikhel",
-   "start": "2026-12-02T17:30:00+05:45",
-   "end": "2026-12-02T17:30:00+05:45",
-   "timed": true,
-   "venue": "Feels, Jhamsikhel",
-   "city": "Kathmandu",
-   "price": "NPR 500",
-   "category": "Talks & tech",
-   "desc": "Feels' trivia night returns, all Bollywood this time: teams of 2 to 5, prizes, 5:30 to 9 PM. Rs 500 per table, snacks included; limited tables, register through the link in Feels' bio or call 9702681263. With Sweet Tooth and Bhokmandu.",
-   "url": "https://katajaam.com/events/IGr4b31enIuWvbb0nCPh",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Board Game Night - Cozy Rooftop Edition",
-   "start": "2026-12-02T17:30:00+05:45",
-   "end": "2026-12-02T17:30:00+05:45",
-   "timed": true,
-   "venue": "High Camp | Rooftop Cafe & Bar",
-   "city": "Kathmandu",
-   "price": "NPR 250",
-   "category": "Other",
-   "desc": "Heyyyyyyy, Dec game night is happening highcampaboveandbeyond. hangrygen_ktm is giving all the players free vouchers worth Rs 250. The team at nobho.np has also planned exciting gifts (will reveal later). Come in your warm pajamas or bring your blankets (bring your whole sirak if you want and can…",
-   "url": "https://katajaam.com/events/bnHWXgqeP6MzBoyF4uzu",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Let's Draw: Interactive Projection Mapping by Maxime Touroute at Kathmandu Durbar Square",
-   "start": "2026-12-02T18:00:00+05:45",
-   "end": "2026-12-02T18:00:00+05:45",
-   "timed": true,
-   "venue": "Gaddi Baithak, Kathmandu Durbar Square, Kathmandu",
-   "city": "Kathmandu",
-   "price": "Free",
-   "category": "Art & culture",
-   "desc": "Alliance Française Kathmandu, Kathmandu Metropolitan City and the French Embassy present Let's Draw: French artist Maxime Touroute turns the façade of Gaddi Baithak into a giant canvas, and the drawings people make on their phones are projected onto it live. Bring a smartphone with internet. Wed 2…",
-   "url": "https://katajaam.com/events/NbNwbpo5hbXr9k5yUEVG",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "KK Tribute Night with Bishwa Nepali & The Band at Bhumi, Lazimpat",
-   "start": "2026-12-02T18:00:00+05:45",
-   "end": "2026-12-02T18:00:00+05:45",
-   "timed": true,
-   "venue": "Bhumi Restaurant and Bar, Lazimpat, Kathmandu",
-   "city": "Kathmandu",
-   "price": "",
    "category": "Music",
-   "desc": "Bhumi's Wednesday tribute night goes to KK: Bishwa Nepali & The Band play his songs (Aankhon Mein Teri, Dil Ibaadat, Khuda Jaane, Zara Sa) from 6 PM at Bhumi Restaurant and Bar, Lazimpat. Reservations: 01-4512193.",
-   "url": "https://katajaam.com/events/laMQOyaGVS0Bo96i4RdJ",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Open Mic Night at Gia's Cafe & Bistro, Satdobato",
-   "start": "2026-12-02T18:00:00+05:45",
-   "end": "2026-12-02T18:00:00+05:45",
-   "timed": true,
-   "venue": "Gia's Cafe & Bistro, Khumaltar Heights, Satdobato, Lalitpur",
-   "city": "Kathmandu",
-   "price": "",
-   "category": "Art & culture",
-   "desc": "Gia's Cafe & Bistro in Khumaltar Heights, Satdobato, opens its stage every Wednesday from 6 PM: singing, poetry, stand-up and acoustic sets. Book a slot to perform or come to listen. Contact: 9709123123, 9851099003.",
-   "url": "https://katajaam.com/events/yDOnqvkOdS9hHd5o7fMe",
+   "desc": "# Enjoy Wednesday night live music in Thamel with Riddim Sons Band at Shisha Lounge & Bar. Experience your favorite songs, delicious food, refreshing cocktails and great nightlife vibes from 8 PM onwards. ## Dinner . Cocktails . Vibes . Live Music All you need for a Thamel Night ",
+   "url": "https://katajaam.com/events/037cSz3Sbl4MSmzn1UQe",
    "sources": [
     "katajaam"
    ]
@@ -161,6 +71,21 @@
    "category": "Music",
    "desc": "A Class of 2026 graduation farewell hip hop night at Sugar KTM, JP Road, Thamel. Doors open at 8 PM.",
    "url": "https://katajaam.com/events/KHd8FK8gEvKf3KCYZsed",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "The XO Experience: Syndicate Vol. 2 with Bessol & Kush at XO Club, Thamel",
+   "start": "2026-12-02T22:00:00+05:45",
+   "end": "2026-12-02T22:00:00+05:45",
+   "timed": true,
+   "venue": "XO Club, Chaksibari Marga, Thamel",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Other",
+   "desc": "Syndicate Vol. 2 takes over XO Club: guest DJs Bessol and Kush with XO's resident DJs Suman, Utsav Muktan, Palden, Mingmar and Chyangba. Wednesday 2 December at XO Club, Chaksibari Marga, Thamel; the club opens at 10 PM. Reservations: 9709157083 / 9709157071.",
+   "url": "https://katajaam.com/events/s3sJPqN8wixb7o5HLtXA",
    "sources": [
     "katajaam"
    ]
@@ -241,6 +166,36 @@
    ]
   },
   {
+   "title": "Tempera Art: Artist Talk & Exhibition by Adeline Scherman at Alliance Française",
+   "start": "2026-12-03T17:00:00+05:45",
+   "end": "2026-12-03T17:00:00+05:45",
+   "timed": true,
+   "venue": "Alliance Française, Jhamsikhel, Lalitpur",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Art & culture",
+   "desc": "French artist Adeline Scherman, on a residency with Alliance Française Kathmandu (16 November to 8 December), shows and talks about her tempera portraits of Nepal, a technique that runs from ancient Egypt and Byzantine icons to Uzbek miniatures, inspired by her time with Thangka painters in…",
+   "url": "https://katajaam.com/events/rwjU1bu1zvD0ZNxd67Vz",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Thursday Movie Night at Sam Ye Garden: Jailer 2",
+   "start": "2026-12-03T18:00:00+05:45",
+   "end": "2026-12-03T18:00:00+05:45",
+   "timed": true,
+   "venue": "Sam Ye Garden Restaurant & Bar, Phurkesalla Marg, Kathmandu",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Art & culture",
+   "desc": "Sam Ye Garden's Thursday movie night screens Jailer 2 in the garden restaurant, 6 PM sharp. Entry is free; book a seat through the QR code on the poster.",
+   "url": "https://katajaam.com/events/skoY1tI9H1GQ3IHYi6S2",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Game Night at The Kalasha Project",
    "start": "2026-12-03T18:00:00+05:45",
    "end": "2026-12-03T18:00:00+05:45",
@@ -266,6 +221,21 @@
    "category": "Other",
    "desc": "The Guest List brings back Intentional Dating, a hosted singles evening for ages 28 to 35 at Gather by UNPLAN in Thamel. 6:30 PM. Rs 2,000 including a drink; register through the link in The Guest List's bio or by DM (the last one filled up).",
    "url": "https://katajaam.com/events/Fl66qFtvV0Ftj9KPbzG9",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Jyovan Bhuju Live at Papa's Bar & Grill, Lazimpat",
+   "start": "2026-12-03T19:00:00+05:45",
+   "end": "2026-12-03T19:00:00+05:45",
+   "timed": true,
+   "venue": "Papa's Bar & Grill, opposite the UAE Embassy, Lazimpat, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "A musical night with Jyovan Bhuju live at Papa's Bar & Grill in Lazimpat, with the in-house DJs Shine & Kream. Thursday 3 December from 7 PM. RSVP: 9714558253 / 9712025425.",
+   "url": "https://katajaam.com/events/kyJ0taugwHZv5uuEphO7",
    "sources": [
     "katajaam"
    ]
@@ -406,6 +376,21 @@
    ]
   },
   {
+   "title": "A Legendary Night at Shisha Lounge & Bar, Thamel",
+   "start": "2026-12-04T18:00:00+05:45",
+   "end": "2026-12-04T18:00:00+05:45",
+   "timed": true,
+   "venue": "Shisha Lounge and Bar, Thamel, Kathmandu",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Music",
+   "desc": "# \"CONVERGENCE\" by The TRINE First ever music video premiere. ## you're invited to be there the moment it drops. Tag the friends who can't miss this. Dinner. Cocktails. Vibes. Live Music. Everything a Thamel night needs, all in one place. ### Live music continues after 7 PM. See you at Shisha.",
+   "url": "https://katajaam.com/events/aJNAD71Sj0hiHUgIbqE7",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Dragnosis: A Queer Variety Show by Queer Honky-Tonk × Queering Healthcare",
    "start": "2026-12-04T18:00:00+05:45",
    "end": "2026-12-04T18:00:00+05:45",
@@ -416,6 +401,36 @@
    "category": "Art & culture",
    "desc": "Queer Honky-Tonk and Queering Healthcare bring Dragnosis, a queer variety show with drag and performance, to T-21 Palace in Baluwatar. Show at 6 PM on Friday 4 December (Mangsir 18). Tickets at the door: Rs 500, pay what you want; open to everyone and no one is turned away. Food and drinks from…",
    "url": "https://katajaam.com/events/eecU44HwSaISkM7tJJLK",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Ghazal Night with Saraswoti at Kalimpong Kitchen, Bhanimandal",
+   "start": "2026-12-04T18:00:00+05:45",
+   "end": "2026-12-04T18:00:00+05:45",
+   "timed": true,
+   "venue": "Kalimpong Kitchen, Bhanimandal, Lalitpur",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Music",
+   "desc": "An evening of ghazal with singer Saraswoti and her musicians at Kalimpong Kitchen, Bhanimandal. Friday 4 December, 6 to 9 PM. Free entry; book a table on 9765341522.",
+   "url": "https://katajaam.com/events/exGTLHIP2rrSzxYmy0Qc",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Tribute to AC/DC ft. Mark Band at Hard Rock Cafe Kathmandu",
+   "start": "2026-12-04T18:30:00+05:45",
+   "end": "2026-12-04T18:30:00+05:45",
+   "timed": true,
+   "venue": "Hard Rock Cafe Kathmandu, Sherpa Mall, Durbarmarg",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "Hard Rock Cafe Kathmandu hosts a concert tribute to AC/DC with Mark Band: a night of the band's rock anthems, live. Friday 4 December from 6:30 PM at Hard Rock Cafe, Sherpa Mall, Durbarmarg. Reservations and information: +977 9801986771.",
+   "url": "https://katajaam.com/events/4qcR9Gh1j9RATPEtQo1a",
    "sources": [
     "katajaam"
    ]
@@ -446,6 +461,21 @@
    "category": "Music",
    "desc": "Kathmandu Community Radio's Chapter 001 celebrates The Barroom's second anniversary on Z Street, Thamel. Headliner Nono Gigsta (France), the 'DJ's favourite DJ' travelling overland from France towards Australia, with Surrender, Monika and One8. A phone-free dancefloor: a sticker goes over your…",
    "url": "https://katajaam.com/events/NsxEKFzzXQNNXq32DbBf",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Dipsoman And Friends 🇺🇸",
+   "start": "2026-12-04T22:00:00+05:45",
+   "end": "2026-12-04T22:00:00+05:45",
+   "timed": true,
+   "venue": "E-55 The Dive Bar, Paryatan Marg",
+   "city": "Kathmandu",
+   "price": "NPR 500",
+   "category": "Other",
+   "desc": "",
+   "url": "https://katajaam.com/events/bMhfzTkP57hdkoMiC9TC",
    "sources": [
     "katajaam"
    ]
@@ -521,6 +551,21 @@
    "category": "Art & culture",
    "desc": "Lighthouse Neural and Hrishav Donor Joshi lead a mindful heritage walk through Patan: stories of the streets and courtyards, attention to body and breath, and shared cultural reflection. Route: Patan Dhoka, Pimbahal, Kumari Ghar, Nakabahil, Akibahal, Nagbahal and the Golden Temple. 8 to 10:30 AM.…",
    "url": "https://katajaam.com/events/rxvD63aw6LWcReA6rUjB",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Lubhu Heritage Walk by Red String",
+   "start": "2026-12-05T08:00:00+05:45",
+   "end": "2026-12-05T08:00:00+05:45",
+   "timed": true,
+   "venue": "Lubhu, Lalitpur",
+   "city": "Kathmandu",
+   "price": "NPR 500",
+   "category": "Art & culture",
+   "desc": "A two-hour morning heritage walk through Lubhu, one of the Kathmandu Valley's oldest Newa settlements and once a textile town, organised by Red String and guided by Rahis Maharjan. Route: Subarna Chatrapur Bihar, Nyath Ganesh Mahadev, Nasal Tole, Chibaha Tole, Mahalaxmi Temple and Govrateshor…",
+   "url": "https://katajaam.com/events/tt6Xb7KohmoDcBGxlavH",
    "sources": [
     "katajaam"
    ]
@@ -616,6 +661,21 @@
    ]
   },
   {
+   "title": "Creative Wellness Weekend at Himalayan Wellness Studio, Thamel",
+   "start": "2026-12-05T13:00:00+05:45",
+   "end": "2026-12-05T13:00:00+05:45",
+   "timed": true,
+   "venue": "Himalayan Wellness Studio, Thamel, Kathmandu",
+   "city": "Kathmandu",
+   "price": "NPR 2,000",
+   "category": "Music",
+   "desc": "An afternoon of art, music and slowing down at Himalayan Wellness Studio in Thamel: canvas painting, live music with an open mic and jam session, social games, and a complimentary sound bath, with a welcome drink. Saturday 5 December, 1 to 5 PM. All-inclusive pass NPR 2,000 per person; small group,…",
+   "url": "https://katajaam.com/events/gLgKO00MyeVEssHPKJaI",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Saturday Skank: Last Dance with Everest Sound System",
    "start": "2026-12-05T13:00:00+05:45",
    "end": "2026-12-05T13:00:00+05:45",
@@ -656,6 +716,21 @@
    "category": "Music",
    "desc": "Sanghu and Bridge Church's Pre-Christmas Music Festival, \"Raising the Next Generation\": music from Gracy Gole, Upasana Shradha Bhandari, Afrita & Band and Sanghu, with speaker Ps. Jomesh Tamang (Dream Church). 2 PM at Bridge Church, Tarakeshwor. Ticketed; price not announced. Info: 9847266376 /…",
    "url": "https://katajaam.com/events/1Ls1LqnobonwL5meEJTh",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Open Studio: Pimeriko & Ryo Shimizu at Bikalpa Art House, Kirtipur",
+   "start": "2026-12-05T14:00:00+05:45",
+   "end": "2026-12-05T14:00:00+05:45",
+   "timed": true,
+   "venue": "Bikalpa Art House, Chobhar, Kirtipur",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Art & culture",
+   "desc": "An open studio with Bikalpa Art Foundation's two artists-in-residence from Japan, Pimeriko and Ryo Shimizu: an informal look at the research and work they have made during their residency in Nepal, a chance to meet them and talk, then an opening reception. Saturday 5 December from 2 PM at Bikalpa…",
+   "url": "https://katajaam.com/events/3aDcYLxINpQEFfnAqagJ",
    "sources": [
     "katajaam"
    ]
@@ -766,6 +841,21 @@
    ]
   },
   {
+   "title": "Sax Appeal: Aashik Shrestha Live at Papa's Bar & Grill, Lazimpat",
+   "start": "2026-12-05T19:00:00+05:45",
+   "end": "2026-12-05T19:00:00+05:45",
+   "timed": true,
+   "venue": "Papa's Bar & Grill, opposite the UAE Embassy, Lazimpat, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "Sax Appeal: live saxophone with Aashik Shrestha at Papa's Bar & Grill in Lazimpat, with in-house DJ Shine & Kream. Saturday 5 December from 7 PM. RSVP: 9714558253 / 9712025425.",
+   "url": "https://katajaam.com/events/ITzpLbF50fkHpMK4aNuJ",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Run After Hour — A Run for Her · Charity Run",
    "start": "2026-12-05T19:00:00+05:45",
    "end": "2026-12-05T19:00:00+05:45",
@@ -791,6 +881,21 @@
    "category": "Music",
    "desc": "Experience an unforgettable musical night with Arthur Gunn Live in Nepal on December 5, 2026, featuring an electrifying live performance in Kathmandu.",
    "url": "https://katajaam.com/events/khalti_ET26BVQGGWPV",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "The Spotlight Project Ep. 2: Gyatso Lama Live and an Aman Karma Bar Takeover at Sips.co, Thamel",
+   "start": "2026-12-05T20:00:00+05:45",
+   "end": "2026-12-05T20:00:00+05:45",
+   "timed": true,
+   "venue": "Sips.co, Narsingh Chowk Marg, Thamel, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "The second Spotlight Project at Sips.co, a series of art, music and culture: a live set by Gyatso Lama (known for his Sufi nights, with Nepali, Hindi, Tibetan, Bhutanese and Western songs) and a bar takeover by Aman Karma, venue manager at Misfits. Saturday 5 December from 8 PM, Narsingh Chowk…",
+   "url": "https://katajaam.com/events/0RQMqkYOwTk5Awh50im3",
    "sources": [
     "katajaam"
    ]
@@ -841,6 +946,21 @@
    ]
   },
   {
+   "title": "Sunday Matinee at Airavat: Ordinary People (1980)",
+   "start": "2026-12-06T15:00:00+05:45",
+   "end": "2026-12-06T15:00:00+05:45",
+   "timed": true,
+   "venue": "Airavat Picture House, Thapathali, Kathmandu",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Art & culture",
+   "desc": "Airavat Picture House's Sunday Matinee screens Robert Redford's Ordinary People (1980), a quiet, moving film about a family coming apart after the death of their eldest son: grief, guilt and the things that go unsaid. Sunday 6 December, 3 PM. Free; limited seats, RSVP 9818966569. Airavat is 500…",
+   "url": "https://katajaam.com/events/TTRQ8leHfroNsagrUS5Q",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Dhvani Baithak – Episode 16 | A Classical Concert by Manasukh Dhvani",
    "start": "2026-12-06T17:00:00+05:45",
    "end": "2026-12-06T17:00:00+05:45",
@@ -851,6 +971,21 @@
    "category": "Music",
    "desc": "ॐ नादब्रह्मणे नमः 🙏 🎶 **Dhvani Baithak – Episode 16 | A Classical Concert by Manasukh Dhvani** Continuing our journey of celebrating and preserving the beauty of Eastern Classical Music, Manasukh Dhvani invites you to the 16th episode of Dhvani Baithak. This edition features a beautiful evening of…",
    "url": "https://katajaam.com/events/4VI1i1yY239dwGZk2Jza",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Dhoka Kholnus: An Intimate Performance and Sharing Session feat. Suski at Goethe-Zentrum",
+   "start": "2026-12-06T18:00:00+05:45",
+   "end": "2026-12-06T18:00:00+05:45",
+   "timed": true,
+   "venue": "Goethe-Zentrum Kathmandu, Ekantakuna, Lalitpur",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Sports & fitness",
+   "desc": "An intimate performance and sharing session featuring Suski, presented as part of the 11th Echoes in the Valley (2027). The evening also celebrates the cohort of Dhoka Kholnus, the lyric-writing workshop run by KathaSatha and supported by Goethe-Zentrum Kathmandu. Sunday 6 December, 6 PM,…",
+   "url": "https://katajaam.com/events/1wDakzFFBYMzzQ7kETqN",
    "sources": [
     "katajaam"
    ]
@@ -871,6 +1006,21 @@
    ]
   },
   {
+   "title": "Noche de Ritmo: Salsa, Bachata & Kizomba Night with DJ Zayir at Papa's Bar & Grill, Lazimpat",
+   "start": "2026-12-06T19:00:00+05:45",
+   "end": "2026-12-06T19:00:00+05:45",
+   "timed": true,
+   "venue": "Papa's Bar & Grill, opposite the UAE Embassy, Lazimpat, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "Noche de Ritmo brings a Latin dance night to Papa's Bar & Grill in Lazimpat: salsa, bachata and kizomba with DJ Zayir (billed DJ Riyaj on the poster) and the in-house DJs Shine & Kream, in association with Luxe Nepal International Fashion Week. Dancers of every level welcome. Sunday 6 December from…",
+   "url": "https://katajaam.com/events/jY7OfsbkXbRvkEWD6O6e",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "AWS Cloud Foundations to Production-Ready Architecture: 3-Day Hands-on Bootcamp",
    "start": "2026-12-07T00:00:00+05:45",
    "end": "2026-12-09T23:59:00+05:45",
@@ -881,6 +1031,36 @@
    "category": "Talks & tech",
    "desc": "A 3-day hands-on AWS bootcamp covering cloud fundamentals, core AWS services, and production-ready cloud architecture.",
    "url": "https://katajaam.com/events/nepvents_cmwls4pnm0004riyvn73gafz8",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Temple Run — Monday Run Club",
+   "start": "2026-12-07T06:15:00+05:45",
+   "end": "2026-12-07T06:15:00+05:45",
+   "timed": true,
+   "venue": "Salesberry Tower, Maharajgunj, Kathmandu",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Sports & fitness",
+   "desc": "Temple Run's weekly Monday morning run from Salesberry Tower, Maharajgunj (opposite the American Embassy). Choose 5 km or 10 km among the temples and trees towards Budhanilkantha. Run flow on Temple Run's poster: 6:00 AM arrival and registration, 6:15 warm-up by the Nepal Police Academy, 6:30 run…",
+   "url": "https://katajaam.com/events/YRWrqBtKwuPj6k5B90my",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Moxy Madness Run",
+   "start": "2026-12-07T19:30:00+05:45",
+   "end": "2026-12-07T19:30:00+05:45",
+   "timed": true,
+   "venue": "Moxy Kathmandu, Bina Marg",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Sports & fitness",
+   "desc": "Moxy Madness: Chase the City, the weekly Monday evening run from Moxy Kathmandu. A 3 km loop (Moxy, Kamalpokhari, Nagpokhari, Jainepal, Durbarmarg, Ghantaghar) with warm-up and briefing at 7:45 PM and the run at 7:55 PM. Gather from 7:30 PM. Register by the QR on the organizer's post; limited to 40…",
+   "url": "https://katajaam.com/events/uutls5YxLHWOeJbMRnNa",
    "sources": [
     "katajaam"
    ]
@@ -901,6 +1081,51 @@
    ]
   },
   {
+   "title": "Tuesday Salsa Addiction – SBK Social at Hot Topic",
+   "start": "2026-12-08T19:30:00+05:45",
+   "end": "2026-12-08T19:30:00+05:45",
+   "timed": true,
+   "venue": "Hot Topic (Ananda Bhawan), Lazimpat",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Music",
+   "desc": "Salsa Nepal's Tuesday SBK social at Hot Topic, Ananda Bhawan, Lazimpat (above Irish Pub): salsa, bachata and kizomba with music by DJ BNYK, from 7:30 PM. Free entry. Salsa Nepal runs it every Tuesday.",
+   "url": "https://katajaam.com/events/9URcmYc6mpUoGbcTCTFL",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Tuesday Karaoke Night at Irish Pub",
+   "start": "2026-12-08T20:00:00+05:45",
+   "end": "2026-12-08T20:00:00+05:45",
+   "timed": true,
+   "venue": "Irish Pub, Lazimpat, Kathmandu",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Music",
+   "desc": "Karaoke night at the Irish Pub, Lazimpat, hosted by Rose (@rosevrtnica) and Kalyan: pick a song and take the mic, from 8 PM. Irish Pub runs karaoke every Tuesday; pool and games, kitchen open until 12:30 AM. Table reservations: 9709077022.",
+   "url": "https://katajaam.com/events/Z6Rolr4KXlqlOoGa7tyF",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Crochet Circle at Taragaon Next",
+   "start": "2026-12-09T15:00:00+05:45",
+   "end": "2026-12-09T15:00:00+05:45",
+   "timed": true,
+   "venue": "Taragaon Next, Boudha, Kathmandu",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Art & culture",
+   "desc": "Taragaon Next's Crochet Circle: sit together, learn from each other and swap ideas in crochet, knitting and sewing. Wednesday 9 December, 3 to 4 PM, at Taragaon Next in Boudha. Not a workshop: bring your own supplies. Free entry; registration required (link in Taragaon Next's bio).",
+   "url": "https://katajaam.com/events/hAWPi8LaRejJaZhxG5XF",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Midweek Jazz by Le Piro at Jazz Upstairs",
    "start": "2026-12-09T20:00:00+05:45",
    "end": "2026-12-09T20:00:00+05:45",
@@ -916,6 +1141,21 @@
    ]
   },
   {
+   "title": "Thursday Wellness Run by Centauro Run Club",
+   "start": "2026-12-10T06:15:00+05:45",
+   "end": "2026-12-10T06:15:00+05:45",
+   "timed": true,
+   "venue": "Chhatrapati Party Palace, Dhobichaur, Kathmandu",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Sports & fitness",
+   "desc": "Centauro Run Club's weekly Thursday wellness run, free and open to all runners. Meet-up 6:15 AM, warm-up 6:30, run starts 6:45. Choose 6 km or 8 km. From Chhatrapati Party Palace, Dhobichaur. It is a regular social run, not a race: no medals, the point is health, movement and people, with different…",
+   "url": "https://katajaam.com/events/zzLHoCEwlf3aHiGw4ICN",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Human Rights Day Film Show: DEVI by Subina Shrestha + State of Silence at Airavat Picture House",
    "start": "2026-12-10T17:30:00+05:45",
    "end": "2026-12-10T17:30:00+05:45",
@@ -926,6 +1166,51 @@
    "category": "Art & culture",
    "desc": "A Human Rights Day screening at Airavat Picture House: DEVI, the documentary by Subina Shrestha, and State of Silence. Limited seats; reserve by calling 981-8966569.",
    "url": "https://katajaam.com/events/D1dTlrP8qVSBjaDyDGoN",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Social Salsa Party at London Pub",
+   "start": "2026-12-10T19:30:00+05:45",
+   "end": "2026-12-10T19:30:00+05:45",
+   "timed": true,
+   "venue": "London Pub, Durbarmarg",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Music",
+   "desc": "Salsa Nepal's weekly Thursday social at London Pub, Durbarmarg: salsa, bachata, kizomba and more with music by DJ BNYK, from 7:30 PM. Hosted by Salsa Dance Academy (Salsa Nepal). Free entry.",
+   "url": "https://katajaam.com/events/NDTGmPAJX44sToNdB8By",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "The Detention Night: Final Bell Edition by Project G at Sugar KTM, Thamel",
+   "start": "2026-12-10T20:00:00+05:45",
+   "end": "2026-12-10T20:00:00+05:45",
+   "timed": true,
+   "venue": "Sugar KTM, JP Road, Thamel",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Other",
+   "desc": "Project G's graduation-season college party, The Detention Night, comes back for a Final Bell Edition at Sugar KTM, Thamel. Thursday 10 December, gates open 8 PM.",
+   "url": "https://katajaam.com/events/BOPQLrbOtzC8MXNtCGcZ",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "From Nepal to Brazil: Fundraiser Concert with Yaju & The Mischievers at Moksh",
+   "start": "2026-12-11T00:00:00+05:45",
+   "end": "2026-12-11T00:00:00+05:45",
+   "timed": false,
+   "venue": "Moksh Live Restaurant & Bar, Jhamsikhel, Lalitpur",
+   "city": "Kathmandu",
+   "price": "NPR 1,000",
+   "category": "Music",
+   "desc": "A fundraiser concert by KJC Production for flutist Yaju Acharya, a Kathmandu Jazz Conservatory alumna from Bhaktapur selected to represent Nepal at Ethno Bahia, an international folk-music programme in Bahia, Brazil. Yaju performs with The Mischievers at Moksh, Jhamsikhel, on Friday 11 December.…",
+   "url": "https://katajaam.com/events/2uda3HCdA0i2EoNpgiEz",
    "sources": [
     "katajaam"
    ]
@@ -1066,6 +1351,21 @@
    ]
   },
   {
+   "title": "Christmas Carousel at EDEN, Sanepa",
+   "start": "2026-12-12T13:00:00+05:45",
+   "end": "2026-12-12T13:00:00+05:45",
+   "timed": true,
+   "venue": "EDEN, Sanepa",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "EDEN Sanepa's Christmas Carousel: an afternoon-into-evening Christmas party from 1 PM with DJs, live music, food, drinks and the whole courtyard dressed for Christmas. Hosted by @eden.sanepa with @edenamphitheatre. Entry price not announced.",
+   "url": "https://katajaam.com/events/uNeRwqfLq1UWJ2vHCPQD",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "HunterHood",
    "start": "2026-12-12T14:00:00+05:45",
    "end": "2026-12-12T14:00:00+05:45",
@@ -1171,6 +1471,21 @@
    ]
   },
   {
+   "title": "KIDPreneur Market: Christmas With a Purpose (5th Edition)",
+   "start": "2026-12-13T11:00:00+05:45",
+   "end": "2026-12-13T11:00:00+05:45",
+   "timed": true,
+   "venue": "Le Sherpa Farmers Garden, Maharajgunj",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Expo & fairs",
+   "desc": "The KIDPreneur Market is back for its 5th edition, a Christmas market where children bake, craft, create and run their very own stalls. Adult vendors with handmade products, festive treats, gifts and other Christmas offerings are welcome too. 11 AM to 5 PM at Le Sherpa, Maharajgunj. Vendor…",
+   "url": "https://katajaam.com/events/hjltwLQT60cFpKv5Cf3a",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Less Desire, Less Pain: A Talk About Finding Satisfaction with Ven. Thubten Wangdu at HBMC, Thamel",
    "start": "2026-12-13T14:00:00+05:45",
    "end": "2026-12-13T14:00:00+05:45",
@@ -1211,6 +1526,36 @@
    "category": "Music",
    "desc": "Midweek jazz: Le Piro at Jazz Upstairs, Lazimpat, on Wednesday 16 December, 8 to 10 PM, from the venue's December 2026 live music line-up. Donation-based entry.",
    "url": "https://katajaam.com/events/EF9D94SdmCHpnlnREnq3",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Birat Expo 2026",
+   "start": "2026-12-17T10:00:00+05:45",
+   "end": "2026-12-17T10:00:00+05:45",
+   "timed": true,
+   "venue": "Degree Campus, Biratnagar, Biratnagar, Koshi Province, Nepal",
+   "city": "Biratnagar",
+   "price": "Free",
+   "category": "Expo & fairs",
+   "desc": "Get ready for an unforgettable musical experience at Birat Expo 2026! 🎤🔥 Join Jamesy on 17 December 2026 for an exciting live performance filled with energetic beats, great music, and an electrifying atmosphere. Whether you're a fan of live music or simply looking for a fun night out, this is your…",
+   "url": "https://katajaam.com/events/eticketnepal_848",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Writing Circle at Taragaon Next",
+   "start": "2026-12-17T15:00:00+05:45",
+   "end": "2026-12-17T15:00:00+05:45",
+   "timed": true,
+   "venue": "Taragaon Next, Boudha, Kathmandu",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Other",
+   "desc": "Taragaon Next's monthly Writing Circle: a space for writing enthusiasts to find a community and write together. Thursday 17 December, 3 to 5 PM, at Taragaon Next in Boudha. Free entry, registration required (link in Taragaon Next's bio).",
+   "url": "https://katajaam.com/events/b5whc8N9PzCilcPzII3i",
    "sources": [
     "katajaam"
    ]
@@ -1351,6 +1696,21 @@
    ]
   },
   {
+   "title": "Shabdakiri Saajh: Poetry, Gazal and Music at Taragaon Next",
+   "start": "2026-12-19T16:00:00+05:45",
+   "end": "2026-12-19T16:00:00+05:45",
+   "timed": true,
+   "venue": "Taragaon Next, Boudha, Kathmandu",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Music",
+   "desc": "Shabdakiri Saajh, an evening of poetry, gazal and music, at Taragaon Next in Boudha. Saturday 19 December from 4 PM. Free entry; performers register through the link in Taragaon Next's bio.",
+   "url": "https://katajaam.com/events/fdTWOXQBtElRhsS33xIg",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Atif Aslam Live in Nepal: Subah Aye Na Tour",
    "start": "2026-12-19T18:00:00+05:45",
    "end": "2026-12-19T18:00:00+05:45",
@@ -1391,6 +1751,21 @@
    "category": "Music",
    "desc": "StrangeZ's underground techno night at E-55 Bar, Thamel (above KC's), Saturday 19 December. Doors open 8 PM, the music starts 10 PM. Free entry, 18+ only.",
    "url": "https://katajaam.com/events/mcfb0UXBOX4HfnY1Tvmn",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "KJC Winter Camp 2026 for Kids at Kathmandu Jazz Conservatory, Jhamsikhel",
+   "start": "2026-12-20T00:00:00+05:45",
+   "end": "2026-12-20T00:00:00+05:45",
+   "timed": false,
+   "venue": "Kathmandu Jazz Conservatory, Jhamsikhel, Lalitpur",
+   "city": "Kathmandu",
+   "price": "NPR 13,500",
+   "category": "Family & kids",
+   "desc": "Kathmandu Jazz Conservatory's 11-day winter camp for children, 20 to 31 December in Jhamsikhel: choir, rhythm and percussion, an introduction to instruments, music writing, art, yoga, a screening of Disney's Fantasia and a one-day outing. Fees: early bird NPR 13,500, regular NPR 15,000; food and…",
+   "url": "https://katajaam.com/events/DOdNfDM354N1x3PQN8CS",
    "sources": [
     "katajaam"
    ]
@@ -1471,6 +1846,21 @@
    ]
   },
   {
+   "title": "Jingle & Mingle: Christmas Market and Live Bands by Kritya Kala at International Club, Sanepa",
+   "start": "2026-12-24T10:00:00+05:45",
+   "end": "2026-12-25T22:00:00+05:45",
+   "timed": true,
+   "venue": "International Club, Sanepa, Lalitpur",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Expo & fairs",
+   "desc": "Kritya Kala's two-day Christmas market at the International Club, Sanepa: local makers and festive stalls on both days, 10 AM to 10 PM, with two live band performances on Thursday 24 December; Friday 25 December is market only. Vendors and bands to be announced.",
+   "url": "https://katajaam.com/events/RieW9KblphigGMQ65pVi",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "5th National Ghar Nirman Fest 2083",
    "start": "2026-12-24T10:30:00+05:45",
    "end": "2026-12-24T10:30:00+05:45",
@@ -1501,6 +1891,21 @@
    ]
   },
   {
+   "title": "Acoustic Open Mic Session at Jam Corner Music Store, Imadol",
+   "start": "2026-12-24T16:00:00+05:45",
+   "end": "2026-12-24T16:00:00+05:45",
+   "timed": true,
+   "venue": "Jam Corner Music Store, Imadol, Lalitpur",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "Jam Corner Music Store's acoustic open mic: come and perform, sing or play, and share your music. Thursday 24 December, 4 to 7 PM, at Jam Corner Music Store, Imadol, Lalitpur.",
+   "url": "https://katajaam.com/events/zKrousgog61oC02TmFDa",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Holly Jolly Christmas with Anuprastha at The Malla Hotel",
    "start": "2026-12-25T00:00:00+05:45",
    "end": "2026-12-25T00:00:00+05:45",
@@ -1511,6 +1916,21 @@
    "category": "Expo & fairs",
    "desc": "Regal Events presents a Christmas Day at The Malla Hotel, Lainchaur: a Christmas market, festive food and a live performance by Anuprastha. Free entry.",
    "url": "https://katajaam.com/events/M1QPQq8aKeWHiS7BSFbg",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "British MUN 11.0 at British Model College, Chakupat",
+   "start": "2026-12-25T00:00:00+05:45",
+   "end": "2026-12-27T00:00:00+05:45",
+   "timed": false,
+   "venue": "British Model College, Chakupat, Lalitpur",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Other",
+   "desc": "British MUN 11.0, the eleventh edition of British Model College's Model United Nations: three days (Fri 25 to Sun 27 Dec) of committee sessions where delegates debate, negotiate and draft resolutions as UN member states. Delegate registration is open through the form in @british_mun11.0's bio…",
+   "url": "https://katajaam.com/events/c9PcaOuylnb5QSDzINdB",
    "sources": [
     "katajaam"
    ]
@@ -1591,6 +2011,21 @@
    ]
   },
   {
+   "title": "Squirrels & Foxes VI: Open Stage at Taragaon Next",
+   "start": "2026-12-26T15:00:00+05:45",
+   "end": "2026-12-26T15:00:00+05:45",
+   "timed": true,
+   "venue": "Taragaon Next, Boudha, Kathmandu",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Art & culture",
+   "desc": "The sixth Squirrels & Foxes, Taragaon Next's open stage for performers: singing, music, poetry, storytelling, comedy and more. Saturday 26 December from 3 PM at Taragaon Next, Boudha. Free entry; registration required to perform (link in Taragaon Next's bio).",
+   "url": "https://katajaam.com/events/CRL9h5qxlPiO9EeiKWxX",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Betana Fest",
    "start": "2026-12-26T15:00:00+05:45",
    "end": "2026-12-26T15:00:00+05:45",
@@ -1651,6 +2086,36 @@
    ]
   },
   {
+   "title": "Doodling Around Taragaon",
+   "start": "2026-12-27T10:00:00+05:45",
+   "end": "2026-12-27T10:00:00+05:45",
+   "timed": true,
+   "venue": "Taragaon Next, Boudha, Kathmandu",
+   "city": "Kathmandu",
+   "price": "NPR 300",
+   "category": "Art & culture",
+   "desc": "A day of doodling around Taragaon Next, the Boudha art space and museum. Sunday 27 December, all day (the gallery is open 10 AM to 5:30 PM). Entry is the gallery fee: NPR 300, NPR 200 for students with ID. Part of Taragaon Next's December programme.",
+   "url": "https://katajaam.com/events/lw5Ww56u7NQlEfozt66Z",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Aneesh Poojari Live in Nepal",
+   "start": "2026-12-27T21:00:00+05:45",
+   "end": "2026-12-27T21:00:00+05:45",
+   "timed": true,
+   "venue": "X.O. Club, Thamel",
+   "city": "Kathmandu",
+   "price": "NPR 599",
+   "category": "Music",
+   "desc": "Experience an electrifying atmosphere, vibrant crowd, and a night filled with music, and unforgettable moments. Gather your friends and get ready to enjoy an incredible nightlife experience as Aneesh Poojari brings the party to life.",
+   "url": "https://katajaam.com/events/khalti_ET265MWRAHWD",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Trishna Gurung & The Collab: Live in Pokhara",
    "start": "2026-12-30T20:00:00+05:45",
    "end": "2026-12-30T20:00:00+05:45",
@@ -1676,6 +2141,21 @@
    "category": "Music",
    "desc": "Midweek jazz: Le Piro at Jazz Upstairs, Lazimpat, on Wednesday 30 December, 8 to 10 PM, from the venue's December 2026 live music line-up. Donation-based entry.",
    "url": "https://katajaam.com/events/jJBYR0seYykpaFcp5ARk",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Gatsby at The Soaltee: New Year's Eve 2026 with Akriti Kakar",
+   "start": "2026-12-31T00:00:00+05:45",
+   "end": "2026-12-31T00:00:00+05:45",
+   "timed": false,
+   "venue": "The Soaltee Kathmandu, Autograph Collection, Tahachal",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "The Soaltee Kathmandu's New Year's Eve night, Gatsby at The Soaltee 2026, headlined by Indian singer Akriti Kakar: an evening of music, glamour and performances to welcome 2027, in the hotel's 60th year. Start time and pass prices are not announced yet; watch @thesoalteekathmandu.",
+   "url": "https://katajaam.com/events/JaC0Fl8NZMkNduJepSgK",
    "sources": [
     "katajaam"
    ]
@@ -1772,18 +2252,18 @@
   }
  ],
  "sources": [
-  "https://katajaam.com/events/near-me: 133 events in page data",
-  "https://katajaam.com/events/nepal: 133 events in page data",
-  "https://katajaam.com/events/free-this-week: 18 events in page data",
-  "https://katajaam.com/events/concerts: 42 events in page data",
-  "https://katajaam.com/events/expos-kathmandu: 9 events in page data",
+  "https://katajaam.com/events/near-me: 172 events in page data",
+  "https://katajaam.com/events/nepal: 172 events in page data",
+  "https://katajaam.com/events/free-this-week: 28 events in page data",
+  "https://katajaam.com/events/concerts: 54 events in page data",
+  "https://katajaam.com/events/expos-kathmandu: 11 events in page data",
   "https://katajaam.com/events: 20 events in page data",
-  "https://katajaam.com/events/this-weekend: 44 events in page data",
-  "https://katajaam.com/lalitpur: 22 events in page data",
+  "https://katajaam.com/events/this-weekend: 56 events in page data",
+  "https://katajaam.com/lalitpur: 32 events in page data",
   "https://katajaam.com/bhaktapur: 2 events in page data",
   "https://katajaam.com/pokhara: 10 events in page data",
   "https://katajaam.com/dharan: 0 events in page data",
   "https://allevents.in/kathmandu/all: 0 events in page data"
  ],
- "updated": "2026-12-01 21:19 UTC"
+ "updated": "2026-12-02 16:55 UTC"
 }
