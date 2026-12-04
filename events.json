@@ -61,36 +61,6 @@
    ]
   },
   {
-   "title": "Intro to OpenInfra & OpenStack",
-   "start": "2026-12-04T00:00:00+05:45",
-   "end": "2026-12-04T00:00:00+05:45",
-   "timed": true,
-   "venue": "Fusemachines, Mid-Baneshwor, Kathmandu, Kathmandu",
-   "city": "Kathmandu",
-   "price": "Free",
-   "category": "Talks & tech",
-   "desc": "Join Nepal's first OpenInfra meetup to explore OpenStack and open infrastructure, network with enthusiasts, and kickstart your open-source journey.",
-   "url": "https://katajaam.com/events/nepvents_cmx33z89f0004a8sgk7mtgt5i",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Prestival 2026 with The Elements at Presidential Graduate School",
-   "start": "2026-12-04T09:00:00+05:45",
-   "end": "2026-12-04T09:00:00+05:45",
-   "timed": true,
-   "venue": "Presidential Graduate School, Baneshwor, Kathmandu",
-   "city": "Kathmandu",
-   "price": "Free",
-   "category": "Music",
-   "desc": "Presidential Graduate School's winter campus festival, from 9 AM, with The Elements on stage around 3–4 PM, plus a coffee rave and DJ sessions with DJ Nihan, live music and jamming, Manka Band and Lakhey Nach, games, challenges and food stalls. Free entry.",
-   "url": "https://katajaam.com/events/1nXRtMj7c5hlVlKvrSTi",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
    "title": "Kirtipur Street Fest 2083 at Nagaun Dobato",
    "start": "2026-12-04T10:00:00+05:45",
    "end": "2026-12-05T18:00:00+05:45",
@@ -106,46 +76,16 @@
    ]
   },
   {
-   "title": "AWS Student Community Dhulikhel 2026",
-   "start": "2026-12-04T10:00:00+05:45",
-   "end": "2026-12-04T10:00:00+05:45",
+   "title": "All I Want for Christmas Is…: NICE Culture Club at Goethe-Zentrum Kathmandu",
+   "start": "2026-12-04T15:00:00+05:45",
+   "end": "2026-12-04T15:00:00+05:45",
    "timed": true,
-   "venue": "Kathmandu University, Dhulikhel",
-   "city": "Kathmandu",
-   "price": "Free",
-   "category": "Talks & tech",
-   "desc": "**AWS SBG at KU** is excited to host **AWS Student Community Day Dhulikhel 2026**, bringing together students, developers, and tech enthusiasts for a day of learning, networking, and innovation. Explore exciting domains including: ☁️ AWS & Cloud Computing 🔐 Cybersecurity & Cloud Security ⚙️ DevOps…",
-   "url": "https://katajaam.com/events/yzUDqHxfSVGpWrfm99IV",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "AVAAN Animation Film Festival 2026, Day 0: Pitching Workshop and Copyright Session",
-   "start": "2026-12-04T11:00:00+05:45",
-   "end": "2026-12-04T11:00:00+05:45",
-   "timed": true,
-   "venue": "Alliance Française Kathmandu, Jhamsikhel, Lalitpur",
+   "venue": "Goethe-Zentrum Kathmandu, Ekantakuna, Lalitpur",
    "city": "Kathmandu",
    "price": "",
-   "category": "Art & culture",
-   "desc": "The AVAAN Animation Film Festival (AAFF 2026, theme 'My Nepal, Reimagined') opens at Alliance Française Kathmandu: opening at 11 AM, a pitching workshop with Shashank Shrestha (11:30-1:30), networking, a copyright awareness session (2-3 PM) and a press meet. Pitching workshop registration at…",
-   "url": "https://katajaam.com/events/A5ziNDtL6u4Ay7TDgJLu",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Pickleball Tournament (Mixed Doubles) by Leo Club of KU Kavre at FitlandHQ, Dhulikhel",
-   "start": "2026-12-04T12:00:00+05:45",
-   "end": "2026-12-04T12:00:00+05:45",
-   "timed": true,
-   "venue": "FitlandHQ, Dhulikhel",
-   "city": "Kathmandu",
-   "price": "NPR 300",
-   "category": "Sports & fitness",
-   "desc": "A mixed-doubles pickleball tournament open to every skill level, run by the Leo Club of Kathmandu University Kavre with FitlandHQ and Amis Cafe & Bakery. Rs 6,000 prize pool. Friday 4 December, 12 to 3 PM at FitlandHQ, Dhulikhel. Entry Rs 300 (Rs 200 for Leo and FitlandHQ members); register through…",
-   "url": "https://katajaam.com/events/rK55J7f8yFwSEp8WbjZa",
+   "category": "Other",
+   "desc": "NICE Culture Club is back: guess German Christmas traditions from suspiciously literal descriptions, dig into the stories behind them and turn what you find into posters. In the garden of Goethe-Zentrum Kathmandu, 3 to 5 PM.",
+   "url": "https://katajaam.com/events/qghUSbQ59j51cBpuCVWK",
    "sources": [
     "katajaam"
    ]
@@ -215,7 +155,7 @@
    "start": "2026-12-04T18:00:00+05:45",
    "end": "2026-12-04T18:00:00+05:45",
    "timed": true,
-   "venue": "Shisha Lounge and Bar, Thamel, Kathmandu",
+   "venue": "Shisha Lounge and Bar, Thamel",
    "city": "Kathmandu",
    "price": "Free",
    "category": "Music",
@@ -286,13 +226,43 @@
    ]
   },
   {
+   "title": "Kathmandu Ko Thitto VZN",
+   "start": "2026-12-04T19:00:00+05:45",
+   "end": "2026-12-04T19:00:00+05:45",
+   "timed": true,
+   "venue": "Sugar KTM, Thamel",
+   "city": "Kathmandu",
+   "price": "NPR 690",
+   "category": "Music",
+   "desc": "Experience the raw energy of KATHMANDU KO THITO live at Sugar KTM! Join us for a night of powerful beats, bold vibes, and unforgettable performances featuring Nakham Vani Aja. Bring your crew and get ready for an unforgettable night of music and energy at JP Road, Thamel, on Friday, December 4.",
+   "url": "https://katajaam.com/events/khalti_ET26GLEX7RDK",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Friday Night Live Music Ft. Airspace Band & Finders Band | Shiaha Lounge & Bar",
+   "start": "2026-12-04T20:00:00+05:45",
+   "end": "2026-12-04T20:00:00+05:45",
+   "timed": true,
+   "venue": "Shisha Lounge and Bar, Thamel, Kathmandu",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Music",
+   "desc": "# Enjoy Friday night live music in Thamel with Airspace Band & Finders Band at Shisha Lounge & Bar. Experience your favorite songs, delicious dinner, refreshing cocktails and great nightlife vibes from 8 PM onwards. ## Dinner . Cocktails . Vibes . Live Music All you need for a Thamel Night",
+   "url": "https://katajaam.com/events/6li8PgR07okHvnOxBYif",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "The Oops Friday Sessions: Live Music + DJ Sunzoo at Irish Pub, Lazimpat",
    "start": "2026-12-04T20:00:00+05:45",
    "end": "2026-12-04T20:00:00+05:45",
    "timed": true,
    "venue": "Irish Pub, Lazimpat, Kathmandu",
    "city": "Kathmandu",
-   "price": "",
+   "price": "Free",
    "category": "Music",
    "desc": "Friday Sessions at Irish Pub, Lazimpat: The Oops, a young covers band, play live from 8 PM, then DJ Sunzoo spins till late. Eleven draught beers, pool, food and cocktails.",
    "url": "https://katajaam.com/events/kK6UfLVnkuWO6y69OS6c",
@@ -901,6 +871,21 @@
    ]
   },
   {
+   "title": "ग्रामीण अस्पताल सेवाको गुणस्तर: Research Seminar on Rural Hospital Governance at Martin Chautari",
+   "start": "2026-12-06T15:00:00+05:45",
+   "end": "2026-12-06T15:00:00+05:45",
+   "timed": true,
+   "venue": "Martin Chautari, Thapathali, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Talks & tech",
+   "desc": "Research Seminar Series (in Nepali): Dr Anup Subedi presents a comparative study within Nepal of how hospital governance and management structures shape the quality of rural hospital services. 3 PM at Martin Chautari, Thapathali.",
+   "url": "https://katajaam.com/events/zez90SAZYSgqko81m09R",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Dhvani Baithak – Episode 16 | A Classical Concert by Manasukh Dhvani",
    "start": "2026-12-06T17:00:00+05:45",
    "end": "2026-12-06T17:00:00+05:45",
@@ -911,6 +896,21 @@
    "category": "Music",
    "desc": "ॐ नादब्रह्मणे नमः 🙏 🎶 **Dhvani Baithak – Episode 16 | A Classical Concert by Manasukh Dhvani** Continuing our journey of celebrating and preserving the beauty of Eastern Classical Music, Manasukh Dhvani invites you to the 16th episode of Dhvani Baithak. This edition features a beautiful evening of…",
    "url": "https://katajaam.com/events/4VI1i1yY239dwGZk2Jza",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "A Life in Books: A Talk by Poet and Novelist Manan Karki at The Learning Centre",
+   "start": "2026-12-06T17:00:00+05:45",
+   "end": "2026-12-06T17:00:00+05:45",
+   "timed": true,
+   "venue": "The Learning Centre, Tangal, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Talks & tech",
+   "desc": "An interaction and reading session with poet and novelist Manan Karki, author of The Memory of Leaves and The Dark Beneath the Waves, at The Learning Centre in Tangal from 5 PM. Contact 9802344594.",
+   "url": "https://katajaam.com/events/MJnPUTCl4W0YsmcTAP1L",
    "sources": [
     "katajaam"
    ]
@@ -1036,6 +1036,21 @@
    ]
   },
   {
+   "title": "Real or Imagined: AI Data Centers and Nationalist Discourse in Nepal – Discussion at Martin Chautari",
+   "start": "2026-12-08T15:00:00+05:45",
+   "end": "2026-12-08T15:00:00+05:45",
+   "timed": true,
+   "venue": "Martin Chautari, Thapathali, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Other",
+   "desc": "Tech and Society Discussion Series 5, jointly organised by Body & Data and Martin Chautari. Sarah Attyani, a digital nationalism and cultures researcher with Body & Data and Alternatives Canada, talks about AI data centres and nationalist discourse in Nepal; historian Ajapa Sharma comments. A…",
+   "url": "https://katajaam.com/events/k7cci6IdGO1Ph6wdKjNz",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Comedy Cafe Open Mic at AmPm Pub, Jhamsikhel",
    "start": "2026-12-08T18:30:00+05:45",
    "end": "2026-12-08T18:30:00+05:45",
@@ -1081,6 +1096,21 @@
    ]
   },
   {
+   "title": "Trash to Treasure: Upcycled Stitching Workshop by Licchavi House × Re.kriti",
+   "start": "2026-12-09T12:00:00+05:45",
+   "end": "2026-12-09T12:00:00+05:45",
+   "timed": true,
+   "venue": "Sattya Media Arts Collective, Jawalakhel, Lalitpur",
+   "city": "Kathmandu",
+   "price": "NPR 1,500",
+   "category": "Art & culture",
+   "desc": "A hands-on stitching workshop with Re.kriti: give old textiles new life with needle and thread, 12 to 4 PM. It is one day of Art of Hands, a three-day making series by Licchavi House at Sattya (9, 10 and 11 December); all three days together cost Rs 3,500. Limited seats, booking through the link in…",
+   "url": "https://katajaam.com/events/ahAv4YpRjGWXFYhgxSru",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Crochet Circle at Taragaon Next",
    "start": "2026-12-09T15:00:00+05:45",
    "end": "2026-12-09T15:00:00+05:45",
@@ -1121,6 +1151,21 @@
    "category": "Sports & fitness",
    "desc": "Centauro Run Club's weekly Thursday wellness run, free and open to all runners. Meet-up 6:15 AM, warm-up 6:30, run starts 6:45. Choose 6 km or 8 km. From Chhatrapati Party Palace, Dhobichaur. It is a regular social run, not a race: no medals, the point is health, movement and people, with different…",
    "url": "https://katajaam.com/events/zzLHoCEwlf3aHiGw4ICN",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Imperfect: Canvas Making Workshop by Licchavi House",
+   "start": "2026-12-10T12:00:00+05:45",
+   "end": "2026-12-10T12:00:00+05:45",
+   "timed": true,
+   "venue": "Sattya Media Arts Collective, Jawalakhel, Lalitpur",
+   "city": "Kathmandu",
+   "price": "NPR 1,200",
+   "category": "Art & culture",
+   "desc": "Unroll your canvas: a hands-on making workshop about working imperfectly by hand, 12 to 4 PM. It is one day of Art of Hands, a three-day making series by Licchavi House at Sattya (9, 10 and 11 December); all three days together cost Rs 3,500. Limited seats, booking through the link in the Licchavi…",
+   "url": "https://katajaam.com/events/KPg2IrLvyZeXtgKu4ATw",
    "sources": [
     "katajaam"
    ]
@@ -1186,6 +1231,21 @@
    ]
   },
   {
+   "title": "After Class Events Presents Grad Night 2026",
+   "start": "2026-12-10T20:00:00+05:45",
+   "end": "2026-12-10T20:00:00+05:45",
+   "timed": true,
+   "venue": "Plan B Off Records, Thamel",
+   "city": "Kathmandu",
+   "price": "NPR 1,000",
+   "category": "Music",
+   "desc": "Get ready to celebrate the end of an era and the beginning of new memories at AfterClass Events Presents Grad Night 2026! 🎓An unforgettable night awaits, bringing together graduates for an evening filled with music, dancing, and endless celebrations. Leave the books behind, hit the dance floor, and…",
+   "url": "https://katajaam.com/events/khalti_ET264SSL4AVP",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "From Nepal to Brazil: Fundraiser Concert with Yaju & The Mischievers at Moksh",
    "start": "2026-12-11T00:00:00+05:45",
    "end": "2026-12-11T00:00:00+05:45",
@@ -1226,6 +1286,21 @@
    "category": "Expo & fairs",
    "desc": "Three days of Karnali at Utpala Cafe, Boudha: a Karnali food breakfast from 8 AM, live cooking, stalls of local products, a kids' corner and face painting, a panel talk, a cultural dress showcase, live music, Deuda and local dance, a photo story and games. Meet the farmers and taste the region's…",
    "url": "https://katajaam.com/events/tclbiF8vbUZ4bQ8G8B5s",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Make Your Own Instrument: Clay Workshop by Licchavi House",
+   "start": "2026-12-11T10:00:00+05:45",
+   "end": "2026-12-11T10:00:00+05:45",
+   "timed": true,
+   "venue": "Sattya Media Arts Collective, Jawalakhel, Lalitpur",
+   "city": "Kathmandu",
+   "price": "NPR 1,200",
+   "category": "Art & culture",
+   "desc": "Mould clay into the shape of a musical instrument you can play, 10 AM to 4 PM. It is one day of Art of Hands, a three-day making series by Licchavi House at Sattya (9, 10 and 11 December); all three days together cost Rs 3,500. Limited seats, booking through the link in the Licchavi House bio.",
+   "url": "https://katajaam.com/events/SP24W2n38yphZHSGPx3X",
    "sources": [
     "katajaam"
    ]
@@ -1316,6 +1391,21 @@
    "category": "Music",
    "desc": "Rapper AMG EBK performs live at Club 16 on Street 16, Lakeside, Pokhara, presented by Tour Events Nepal. Tickets are not out yet (\"will be released soon\"); start time not announced.",
    "url": "https://katajaam.com/events/6jWU1BiAFV2IVzA4KtYE",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "KTM Outdoor Fest 2026 at Suntakhan, Tarebhir",
+   "start": "2026-12-12T00:00:00+05:45",
+   "end": "2026-12-20T00:00:00+05:45",
+   "timed": false,
+   "venue": "Suntakhan, Tarebhir, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Expo & fairs",
+   "desc": "The fourth KTM Outdoor Fest, a community-run outdoor festival at Suntakhan near Tarebhir, Kathmandu, 12 to 20 December: climbing, highlining, a backyard ultra, skateboarding, BMX, b-boying, calisthenics, art, music and poetry. Book a spot through the form linked in the organizer's bio.",
+   "url": "https://katajaam.com/events/JlL04ga3yRLiF2idfk4R",
    "sources": [
     "katajaam"
    ]
@@ -1456,21 +1546,6 @@
    ]
   },
   {
-   "title": "Sodhi, Pedro Aibéo, Adhishree Kaspal & Kanta dAb dAb: Live Fusion Concert at Moksh",
-   "start": "2026-12-12T19:30:00+05:45",
-   "end": "2026-12-12T19:30:00+05:45",
-   "timed": true,
-   "venue": "Moksh Live, Jhamsikhel, Lalitpur",
-   "city": "Kathmandu",
-   "price": "NPR 1,000",
-   "category": "Music",
-   "desc": "A one-off fusion concert at Moksh, Jhamsikhel: Scottish tabla player Sodhi, Portuguese bagpiper Pedro Aibéo, Nepali vocalist Adhishree Kaspal and the instrumental fusion trio Kanta dAb dAb play together for the first time — pieces from Homebound and Kanta dAb dAb, new compositions, traditional…",
-   "url": "https://katajaam.com/events/fGUHnKUjRLnLEsLumWCH",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
    "title": "Shesh the Blues Outfit at Jazz Upstairs",
    "start": "2026-12-12T20:00:00+05:45",
    "end": "2026-12-12T20:00:00+05:45",
@@ -1591,16 +1666,16 @@
    ]
   },
   {
-   "title": "Birat Expo 2026",
-   "start": "2026-12-17T10:00:00+05:45",
-   "end": "2026-12-17T10:00:00+05:45",
+   "title": "BIRAT EXPO 2026",
+   "start": "2026-12-17T09:00:00+05:45",
+   "end": "2026-12-17T09:00:00+05:45",
    "timed": true,
    "venue": "Degree Campus, Biratnagar, Biratnagar, Koshi Province, Nepal",
    "city": "Biratnagar",
    "price": "Free",
    "category": "Expo & fairs",
-   "desc": "Get ready for an unforgettable musical experience at Birat Expo 2026! 🎤🔥 Join Jamesy on 17 December 2026 for an exciting live performance filled with energetic beats, great music, and an electrifying atmosphere. Whether you're a fan of live music or simply looking for a fun night out, this is your…",
-   "url": "https://katajaam.com/events/eticketnepal_848",
+   "desc": "Experience Nepal's premier business ecosystem platform at Birat Expo 2026! Organized by the Chamber of Industries, Morang, this mega-event runs from Dec 17–26, 2026 (02–11 Poush, 2083) at Degree Campus, Biratnagar. Alongside industrial exhibitions, enjoy electrifying live performances by top…",
+   "url": "https://katajaam.com/events/eticketnepal_853",
    "sources": [
     "katajaam"
    ]
@@ -1681,6 +1756,21 @@
    ]
   },
   {
+   "title": "AWS Student Community Day Dharan 2026",
+   "start": "2026-12-19T00:00:00+05:45",
+   "end": "2026-12-19T00:00:00+05:45",
+   "timed": true,
+   "venue": "Hotel Dharan Kitchen, Bargachhi, Dharan, Dharan",
+   "city": "Dharan",
+   "price": "Free",
+   "category": "Talks & tech",
+   "desc": "Join AWS Student Community Day 2026 in Dharan for hands‑on cloud workshops, AI talks, career guidance, and vibrant networking with students and industry experts.",
+   "url": "https://katajaam.com/events/nepvents_cmws6tbee0004tofjp23ycwem",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "10th Deep Saanjh: A Decade of Music in Deep, Pokhara",
    "start": "2026-12-19T00:00:00+05:45",
    "end": "2026-12-19T00:00:00+05:45",
@@ -1691,6 +1781,21 @@
    "category": "Music",
    "desc": "Deep 16 Community celebrates ten years of Deep Saanjh with an evening of live music in Deep, Pokhara-16 (Manipal College Road), with Deepak Thapa as honoured guest and bands on the poster including Lekali. Saturday 19 December (Poush 4, 2083). Start time and entry not announced yet.",
    "url": "https://katajaam.com/events/VPBkMdFDvpbIb54PRlwZ",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "11th Bass Day Nepal 2026 at Kyampa, Sanepa",
+   "start": "2026-12-19T00:00:00+05:45",
+   "end": "2026-12-19T00:00:00+05:45",
+   "timed": false,
+   "venue": "Kyampa - The Social Hub, Sanepa",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Other",
+   "desc": "The 11th edition of Bass Day Nepal, the yearly gathering that celebrates bass players and the bass guitar in Nepal, at Kyampa - The Social Hub in Sanepa. The start time and line-up have not been announced yet.",
+   "url": "https://katajaam.com/events/o2coP0y85jE7jpBaA9hg",
    "sources": [
     "katajaam"
    ]
@@ -1751,6 +1856,21 @@
    "category": "Art & culture",
    "desc": "Day 2 of the AVAAN Animation Film Festival at Alliance Française Kathmandu, 1:30 to 5:30 PM: the pitching session (2-4 PM), a tea break and a special screening (4:30-5:30).",
    "url": "https://katajaam.com/events/nqimeEk6mjXyaMWRHP9S",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "RUN for the hope of it all",
+   "start": "2026-12-19T15:21:00+05:45",
+   "end": "2026-12-19T15:21:00+05:45",
+   "timed": true,
+   "venue": "Jawalakhel",
+   "city": "Kathmandu",
+   "price": "NPR 350",
+   "category": "Sports & fitness",
+   "desc": "Run for the Hope of it All is a fundraising run for Suicide Prevention, as part of Project LOUD's Thousand Reasons to Stay Campaign. The funds raised from this run will help us fund the production of Hope Kit; a suicide prevention toolkit based in art and creativity. This will be an open resource…",
+   "url": "https://katajaam.com/events/6gaYjfAEino4yLWp9S8J",
    "sources": [
     "katajaam"
    ]
@@ -1891,16 +2011,16 @@
    ]
   },
   {
-   "title": "Bipul Chettri: Pravah Nepal Tour — Kathmandu",
+   "title": "Park Takeover 2026: Christmas Edition by Kings National Basketball League",
    "start": "2026-12-24T00:00:00+05:45",
    "end": "2026-12-24T00:00:00+05:45",
    "timed": false,
-   "venue": "Venue to be announced",
+   "venue": "Bishal Milan Kendra (BMK), Chandol, Kathmandu",
    "city": "Kathmandu",
    "price": "",
-   "category": "Music",
-   "desc": "Bipul Chettri brings the Pravah Nepal Tour to Kathmandu on 24 December, after stops in Butwal, Nepalgunj, Pokhara and Chitwan. Presented by Xtreme Energy Drink, managed by Takshak Entertainment, produced by Project Studio. Registration is open now: tag a friend on the announcement post and share it…",
-   "url": "https://katajaam.com/events/Ux6RWIKneCcZYUaEAhLX",
+   "category": "Expo & fairs",
+   "desc": "Two days (24 and 25 December) of basketball and Christmas at Bishal Milan Kendra (BMK), Chandol: skill challenges, a 3-point contest, 1v1 women's and 3v3 men's pickup basketball with cash prizes, plus a Christmas market with stalls, food, music, a lucky draw and gift hampers. Teams register by the…",
+   "url": "https://katajaam.com/events/F5KlDB4AP3rvHWgoCQzQ",
    "sources": [
     "katajaam"
    ]
@@ -1966,6 +2086,21 @@
    ]
   },
   {
+   "title": "Bipul Chettri: Pravah Nepal Tour — Kathmandu",
+   "start": "2026-12-24T17:00:00+05:45",
+   "end": "2026-12-24T17:00:00+05:45",
+   "timed": true,
+   "venue": "Venue to be announced",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "Bipul Chettri brings the Pravah Nepal Tour to Kathmandu on 24 December, after stops in Butwal, Nepalgunj, Pokhara and Chitwan. Presented by Xtreme Energy Drink, managed by Takshak Entertainment, produced by Project Studio. Registration is open now: tag a friend on the announcement post and share it…",
+   "url": "https://katajaam.com/events/Ux6RWIKneCcZYUaEAhLX",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Holly Jolly Christmas with Anuprastha at The Malla Hotel",
    "start": "2026-12-25T00:00:00+05:45",
    "end": "2026-12-25T00:00:00+05:45",
@@ -2006,6 +2141,21 @@
    "category": "Food & drink",
    "desc": "A Christmas Day carnival by the pool at Holiday Inn Resort Kathmandu Budhanilkantha, 12:30 to 4 PM: a bouncy castle, face painting and trampolines for kids, live music, a festive buffet with live cooking counters, unlimited mocktails and a glass of mulled wine, and pool access. Brunch NPR 2,800 per…",
    "url": "https://katajaam.com/events/TbBUy662y5O96ga7Bp7y",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "SACHHYATKAR with a LEGEND - DEEP SHRESTHA",
+   "start": "2026-12-25T18:00:00+05:45",
+   "end": "2026-12-25T18:00:00+05:45",
+   "timed": true,
+   "venue": "Ramalaya, Bansbari",
+   "city": "Kathmandu",
+   "price": "NPR 6,667",
+   "category": "Music",
+   "desc": "Get ready for “Sachhyatkar with a Legend – Deep Shrestha,” an unforgettable musical evening celebrating the timeless voice and melodies of legendary Nepali singer Deep Shrestha. Experience his iconic songs and soulful performances in a special live musical gathering. Join us for a night filled with…",
+   "url": "https://katajaam.com/events/khalti_ET26BBVLKDW5",
    "sources": [
     "katajaam"
    ]
@@ -2066,6 +2216,21 @@
    "category": "Art & culture",
    "desc": "The first Shangri-La Literature Festival, presented by the Kathmandu Shangrila Foundation under the theme 'Nepal, A Shangri-La?': two days of literary conversations on children's literature, literature from the margins, youth literature, memoirs and poetry, with poetry recitals, music, dance,…",
    "url": "https://katajaam.com/events/nXIWkyCNH0VG4v5OuOGP",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Thecho Music Jatra 2 by Audio Dynamic Entertainment",
+   "start": "2026-12-26T13:00:00+05:45",
+   "end": "2026-12-26T13:00:00+05:45",
+   "timed": true,
+   "venue": "Thecho, Lalitpur",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "Audio Dynamic Entertainment brings back Thecho Music Jatra for a second edition: an afternoon-into-evening celebration of live music and culture in Thecho, Lalitpur, from 1 PM on 11 Poush 2083. The line-up has not been announced yet.",
+   "url": "https://katajaam.com/events/Av6calNQcnjDJ5sLd273",
    "sources": [
     "katajaam"
    ]
@@ -2176,6 +2341,21 @@
    ]
   },
   {
+   "title": "Seven Lake Fest 2026",
+   "start": "2026-12-29T17:00:00+05:45",
+   "end": "2026-12-29T17:00:00+05:45",
+   "timed": true,
+   "venue": "Dadakonak, Lekhnath, Gandaki Province, Nepal",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Expo & fairs",
+   "desc": "Get ready for an exciting celebration of music, entertainment, and togetherness at Seven Lake Fest 2026! Bringing together an amazing lineup of artists, including Purna and the band, AYG, Leezeyn (Ka Gang), The Inflame Band, and Naulo Bihani Group, this festival promises a memorable musical…",
+   "url": "https://katajaam.com/events/eticketnepal_851",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Trishna Gurung & The Collab: Live in Pokhara",
    "start": "2026-12-30T20:00:00+05:45",
    "end": "2026-12-30T20:00:00+05:45",
@@ -2216,6 +2396,21 @@
    "category": "Music",
    "desc": "The Soaltee Kathmandu's New Year's Eve night, Gatsby at The Soaltee 2026, headlined by Indian singer Akriti Kakar: an evening of music, glamour and performances to welcome 2027, in the hotel's 60th year. Start time and pass prices are not announced yet; watch @thesoalteekathmandu.",
    "url": "https://katajaam.com/events/JaC0Fl8NZMkNduJepSgK",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "New Year's Eve at Hard Rock Cafe Kathmandu with Kabin, The Heartbreakers and Bir Bahadur Biswakarma",
+   "start": "2026-12-31T00:00:00+05:45",
+   "end": "2026-12-31T00:00:00+05:45",
+   "timed": false,
+   "venue": "Hard Rock Cafe Kathmandu, Sherpa Mall, Durbarmarg",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "Hard Rock Cafe Kathmandu's New Year's Eve night: Kabin, The Heartbreakers and Bir Bahadur Biswakarma live, from the venue's December live music programme. Table reservations by phone or email with the venue. Start time and entry not announced.",
+   "url": "https://katajaam.com/events/W7Ob49L44cU5U5FBaMQf",
    "sources": [
     "katajaam"
    ]
@@ -2326,6 +2521,21 @@
    ]
   },
   {
+   "title": "Nepal Moto Assembly 2027 at Chobhar Ground, Kirtipur",
+   "start": "2027-01-16T00:00:00+05:45",
+   "end": "2027-01-16T00:00:00+05:45",
+   "timed": false,
+   "venue": "Chobhar Ground, Kirtipur",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "Nepal Moto Assembly, a biker's day out by Savi Entertainment that brings the riding community together with live music: three artists on one stage, line-up still a mystery. At Chobhar Ground, Kirtipur. Start time and ticket price have not been announced yet.",
+   "url": "https://katajaam.com/events/mAtZZqJngRHbhZoLXpaW",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "ZRunners Superhero Run 2027",
    "start": "2027-01-30T00:00:00+05:45",
    "end": "2027-01-30T00:00:00+05:45",
@@ -2342,18 +2552,18 @@
   }
  ],
  "sources": [
-  "https://katajaam.com/events/near-me: 168 events in page data",
-  "https://katajaam.com/events/nepal: 168 events in page data",
-  "https://katajaam.com/events/free-this-week: 25 events in page data",
-  "https://katajaam.com/events/concerts: 56 events in page data",
-  "https://katajaam.com/events/expos-kathmandu: 12 events in page data",
+  "https://katajaam.com/events/near-me: 190 events in page data",
+  "https://katajaam.com/events/nepal: 190 events in page data",
+  "https://katajaam.com/events/free-this-week: 29 events in page data",
+  "https://katajaam.com/events/concerts: 64 events in page data",
+  "https://katajaam.com/events/expos-kathmandu: 14 events in page data",
   "https://katajaam.com/events: 20 events in page data",
-  "https://katajaam.com/events/this-weekend: 66 events in page data",
-  "https://katajaam.com/lalitpur: 35 events in page data",
+  "https://katajaam.com/events/this-weekend: 72 events in page data",
+  "https://katajaam.com/lalitpur: 42 events in page data",
   "https://katajaam.com/bhaktapur: 3 events in page data",
-  "https://katajaam.com/pokhara: 10 events in page data",
-  "https://katajaam.com/dharan: 0 events in page data",
+  "https://katajaam.com/pokhara: 11 events in page data",
+  "https://katajaam.com/dharan: 1 events in page data",
   "https://allevents.in/kathmandu/all: 0 events in page data"
  ],
- "updated": "2026-12-03 18:54 UTC"
+ "updated": "2026-12-04 10:00 UTC"
 }
