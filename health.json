@@ -1,9 +1,10 @@
 {
- "checked": "2026-12-05T04:46:55Z",
+ "checked": "2026-12-06T04:26:13Z",
  "issues": [],
  "notes": [
+  "Nepal Rastra Bank holiday page not reachable today (will retry)",
   "watching 14 official holiday notices",
-  "app 1.8.0 download OK (57 MB)",
+  "app 1.9.0 download OK (58 MB)",
   "no expiring keys or tokens (robot uses GitHub's built-in token; app signing key valid to 2054)"
  ]
 }
