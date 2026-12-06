@@ -181,6 +181,21 @@
    ]
   },
   {
+   "title": "Connection Band at Shisha: Sunday Night Live Music in Thamel",
+   "start": "2026-12-06T20:00:00+05:45",
+   "end": "2026-12-06T20:00:00+05:45",
+   "timed": true,
+   "venue": "Shisha Lounge and Bar, Thamel",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Music",
+   "desc": "# Finish you weekend perfectly with Connection Band at Shisha Lounge and Bar Thamel ## Join us for a chilly night of live music, vibes and drinks. See you at the show! Show starts around 8 - 9 PM ## Join us early to catch the best seats and you may even get there at our Happy Hour starting from…",
+   "url": "https://katajaam.com/events/TG2mpzfUKdOY8sZp9DVL",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "AWS Cloud Foundations to Production-Ready Architecture: 3-Day Hands-on Bootcamp",
    "start": "2026-12-07T00:00:00+05:45",
    "end": "2026-12-09T23:59:00+05:45",
@@ -356,6 +371,21 @@
    "category": "Music",
    "desc": "Midweek jazz: Le Piro at Jazz Upstairs, Lazimpat, on Wednesday 9 December, 8 to 10 PM, from the venue's December 2026 live music line-up. Donation-based entry.",
    "url": "https://katajaam.com/events/6r8Lhvou7uJzinnjxzGj",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "From Cloud to Code: Building Modern AWS Infrastructure",
+   "start": "2026-12-10T00:00:00+05:45",
+   "end": "2026-12-10T00:00:00+05:45",
+   "timed": true,
+   "venue": "Ycotek, Shikali Marg, Lalitpur, Lalitpur",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Talks & tech",
+   "desc": "Join AWS User Group Nepal and Ycoteck for a hands‑on meetup on AWS infrastructure and Terraform, featuring expert talks, live demos, and networking for developers and cloud enthusiasts.",
+   "url": "https://katajaam.com/events/nepvents_cmxacdyti0004u6lh297r4zq9",
    "sources": [
     "katajaam"
    ]
@@ -856,6 +886,21 @@
    ]
   },
   {
+   "title": "Authentic Connections",
+   "start": "2026-12-13T11:00:00+05:45",
+   "end": "2026-12-13T11:00:00+05:45",
+   "timed": true,
+   "venue": "Sattya Media Arts Collective, Pulchowk Rd",
+   "city": "Kathmandu",
+   "price": "NPR 650",
+   "category": "Other",
+   "desc": "Are you - Frustrated by कुरा काट्ने & खुट्टा तान्ने culture? - Plagued by social anxiety? - Tired of putting on social masks? - Scared about sharing yourself with others vulnerably? - Don’t know how to express your needs at work? Join us to explore vulnerability through games, meditation, and…",
+   "url": "https://katajaam.com/events/od2A15P8jVvny8DksGAz",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Less Desire, Less Pain: A Talk About Finding Satisfaction with Ven. Thubten Wangdu at HBMC, Thamel",
    "start": "2026-12-13T14:00:00+05:45",
    "end": "2026-12-13T14:00:00+05:45",
@@ -1241,6 +1286,21 @@
    "category": "Music",
    "desc": "StrangeZ's underground techno night at E-55 Bar, Thamel (above KC's), Saturday 19 December. Doors open 8 PM, the music starts 10 PM. Free entry, 18+ only.",
    "url": "https://katajaam.com/events/mcfb0UXBOX4HfnY1Tvmn",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Beyond Time Zones: Building a Smarter System of Work for Global Teams",
+   "start": "2026-12-20T00:00:00+05:45",
+   "end": "2026-12-20T00:00:00+05:45",
+   "timed": true,
+   "venue": "Kathmandu Marriott Hotel, Manakamana Marg, Kathmandu",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Other",
+   "desc": "Join Atlassian Community Kathmandu to explore strategies for seamless collaboration across time zones, featuring expert insights on asynchronous communication, ownership, and productivity for global teams.",
+   "url": "https://katajaam.com/events/nepvents_cmxabsihb0004eiec5u2ymxrr",
    "sources": [
     "katajaam"
    ]
@@ -1952,18 +2012,18 @@
   }
  ],
  "sources": [
-  "https://katajaam.com/events/near-me: 141 events in page data",
-  "https://katajaam.com/events/nepal: 141 events in page data",
-  "https://katajaam.com/events/free-this-week: 17 events in page data",
+  "https://katajaam.com/events/near-me: 145 events in page data",
+  "https://katajaam.com/events/nepal: 145 events in page data",
+  "https://katajaam.com/events/free-this-week: 19 events in page data",
   "https://katajaam.com/events/concerts: 43 events in page data",
   "https://katajaam.com/events/expos-kathmandu: 12 events in page data",
   "https://katajaam.com/events: 20 events in page data",
-  "https://katajaam.com/events/this-weekend: 12 events in page data",
-  "https://katajaam.com/lalitpur: 32 events in page data",
+  "https://katajaam.com/events/this-weekend: 13 events in page data",
+  "https://katajaam.com/lalitpur: 34 events in page data",
   "https://katajaam.com/bhaktapur: 3 events in page data",
   "https://katajaam.com/pokhara: 9 events in page data",
   "https://katajaam.com/dharan: 1 events in page data",
   "https://allevents.in/kathmandu/all: 0 events in page data"
  ],
- "updated": "2026-12-05 19:27 UTC"
+ "updated": "2026-12-06 10:32 UTC"
 }
