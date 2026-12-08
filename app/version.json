@@ -1,9 +1,9 @@
 {
- "version": "1.9.0",
- "build": 14,
+ "version": "1.9.1",
+ "build": 15,
  "url": "https://raw.githubusercontent.com/Pkagfamily/Nepali-patro-holidays/app-download/Nepali-Patro.apk",
- "sha256": "9c2a63cd939f3e1a8aa941fd69fbb6221b8d65bed0fcc7e17f30ff957f957d0c",
- "notes": "New: simpler Add/Edit screen, repeat on any weekday (e.g. 2nd Saturday), edit or delete one date / following / all, Mark done and Remind in 1 hour on reminders, swipe to finish or delete with Undo, more reliable reminders",
+ "sha256": "2764adbc5a4e07b7b0bcf8757cbb5e206bf2fad6909a9adeeab9e952805bf865",
+ "notes": "No more daily morning message: you get an alert only on days banks or offices are closed for a holiday",
  "revoked": [
   "2712d44890d5df9c0708d5e8636e5d4313fcd388ff1e840c2b5e5649cef0d80b",
   "5437ae8cd15cabb079b8223bb630e1079cca3c68cdb87d8ae97bf0b8cd2008bf"
