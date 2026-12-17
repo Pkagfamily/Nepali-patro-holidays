@@ -61,51 +61,6 @@
    ]
   },
   {
-   "title": "Birat Expo 2026",
-   "start": "2026-12-17T10:00:00+05:45",
-   "end": "2026-12-17T10:00:00+05:45",
-   "timed": true,
-   "venue": "Degree Campus, Biratnagar, Biratnagar, Koshi Province, Nepal",
-   "city": "Biratnagar",
-   "price": "Free",
-   "category": "Expo & fairs",
-   "desc": "Get ready for an unforgettable musical experience at Birat Expo 2026! 🎤🔥 Join Jamesy on 17 December 2026 for an exciting live performance filled with energetic beats, great music, and an electrifying atmosphere. Whether you're a fan of live music or simply looking for a fun night out, this is your…",
-   "url": "https://katajaam.com/events/eticketnepal_848",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Justice & the Human Mind: Case-Based Learning Challenge by NSRC at Nepal Bar Association",
-   "start": "2026-12-17T11:00:00+05:45",
-   "end": "2026-12-17T11:00:00+05:45",
-   "timed": true,
-   "venue": "Nepal Bar Association, Ramshah Path, Kathmandu",
-   "city": "Kathmandu",
-   "price": "NPR 600",
-   "category": "Other",
-   "desc": "A four-hour interdisciplinary case challenge for students and young professionals in law, psychology and the social sciences: teams analyse real-world cases, argue and defend positions, and hear an expert panel; certificates for all and recognition for the winning team. Organized by the National…",
-   "url": "https://katajaam.com/events/si0oNxsQhmxTDFCUE4JX",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Writing Circle at Taragaon Next",
-   "start": "2026-12-17T15:00:00+05:45",
-   "end": "2026-12-17T15:00:00+05:45",
-   "timed": true,
-   "venue": "Taragaon Next, Boudha, Kathmandu",
-   "city": "Kathmandu",
-   "price": "Free",
-   "category": "Other",
-   "desc": "Taragaon Next's monthly Writing Circle: a space for writing enthusiasts to find a community and write together. Thursday 17 December, 3 to 5 PM, at Taragaon Next in Boudha. Free entry, registration required (link in Taragaon Next's bio).",
-   "url": "https://katajaam.com/events/b5whc8N9PzCilcPzII3i",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
    "title": "PanaPanaMa (पानापानामा): The December Show by Euta Swatantra Prayash",
    "start": "2026-12-17T17:00:00+05:45",
    "end": "2027-01-14T17:00:00+05:45",
@@ -161,6 +116,21 @@
    "category": "Music",
    "desc": "Salsa Nepal's weekly Thursday social at London Pub, Durbarmarg: salsa, bachata, kizomba and more with music by DJ BNYK, from 7:30 PM. Hosted by Salsa Dance Academy (Salsa Nepal). Free entry.",
    "url": "https://katajaam.com/events/LWoY7B3l9eUmUOGM8ZC7",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Thursday Night Live Music Ft. IV'Z Band | Shisha Lounge & Bar, Thamel",
+   "start": "2026-12-17T20:00:00+05:45",
+   "end": "2026-12-17T20:00:00+05:45",
+   "timed": true,
+   "venue": "Shisha Lounge and Bar, Thamel, Kathmandu",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Music",
+   "desc": "# Enjoy live music, delicious food, refreshing cocktails and amazing vibes as IV'Z Band takes the stage for an unforgettable Thursday night, starting at 8 PM at Shisha Lounge & Bar! ## Dinner, Cocktails, Vibes & Live Music All you need for a Thamel Night",
+   "url": "https://katajaam.com/events/PeN6Ut87c1wegU9xu0jN",
    "sources": [
     "katajaam"
    ]
@@ -2942,9 +2912,9 @@
   }
  ],
  "sources": [
-  "https://katajaam.com/events/near-me: 206 events in page data",
-  "https://katajaam.com/events/nepal: 206 events in page data",
-  "https://katajaam.com/events/free-this-week: 32 events in page data",
+  "https://katajaam.com/events/near-me: 207 events in page data",
+  "https://katajaam.com/events/nepal: 207 events in page data",
+  "https://katajaam.com/events/free-this-week: 33 events in page data",
   "https://katajaam.com/events/concerts: 58 events in page data",
   "https://katajaam.com/events/expos-kathmandu: 14 events in page data",
   "https://katajaam.com/events: 20 events in page data",
@@ -2955,5 +2925,5 @@
   "https://katajaam.com/dharan: 2 events in page data",
   "https://allevents.in/kathmandu/all: 0 events in page data"
  ],
- "updated": "2026-12-17 06:02 UTC"
+ "updated": "2026-12-17 13:19 UTC"
 }
