@@ -166,21 +166,6 @@
    ]
   },
   {
-   "title": "DevFest Nepal 2026",
-   "start": "2026-12-19T00:00:00+05:45",
-   "end": "2026-12-19T00:00:00+05:45",
-   "timed": true,
-   "venue": "Kumari Hall, Islington College, Kathmandu, Kathmandu",
-   "city": "Kathmandu",
-   "price": "NPR 800",
-   "category": "Talks & tech",
-   "desc": "DevFest Nepal 2026 unites developers, designers, and innovators for AI, cloud, web, and mobile sessions, networking, and hands‑on workshops in Kathmandu.",
-   "url": "https://katajaam.com/events/nepvents_cmwx6fmtw000413j9ee3teh27",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
    "title": "Catalyst 2026",
    "start": "2026-12-19T00:00:00+05:45",
    "end": "2026-12-20T23:59:00+05:45",
@@ -191,66 +176,6 @@
    "category": "Talks & tech",
    "desc": "Free 24‑hour hackathon for teens 13‑20 in Biratnagar, offering mentorship, meals and a chance to turn ideas into working projects.",
    "url": "https://katajaam.com/events/nepvents_cmx5la5e70009ecfchhs11x1n",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "10th Deep Saanjh: A Decade of Music in Deep, Pokhara",
-   "start": "2026-12-19T00:00:00+05:45",
-   "end": "2026-12-19T00:00:00+05:45",
-   "timed": false,
-   "venue": "Deep, Pokhara-16 (Manipal College Road), Pokhara",
-   "city": "Pokhara",
-   "price": "",
-   "category": "Music",
-   "desc": "Deep 16 Community celebrates ten years of Deep Saanjh with an evening of live music in Deep, Pokhara-16 (Manipal College Road), with Deepak Thapa as honoured guest and bands on the poster including Lekali. Saturday 19 December (Poush 4, 2083). Start time and entry not announced yet.",
-   "url": "https://katajaam.com/events/VPBkMdFDvpbIb54PRlwZ",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "AWS Student Community Day Dharan 2026",
-   "start": "2026-12-19T00:00:00+05:45",
-   "end": "2026-12-19T00:00:00+05:45",
-   "timed": false,
-   "venue": "Hotel Dharan Kitchen, Bargachhi, Dharan, Dharan",
-   "city": "Dharan",
-   "price": "Free",
-   "category": "Talks & tech",
-   "desc": "Join AWS Student Community Day 2026 in Dharan for hands‑on cloud workshops, AI talks, career guidance, and vibrant networking with students and industry experts.",
-   "url": "https://katajaam.com/events/nepvents_cmws6tbee0004tofjp23ycwem",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Christmas Market at Fusion Park, Maharajgunj ft. Samyog & Sujina",
-   "start": "2026-12-19T00:00:00+05:45",
-   "end": "2026-12-19T00:00:00+05:45",
-   "timed": false,
-   "venue": "Fusion Park Restaurant, Maharajgunj, Kathmandu",
-   "city": "Kathmandu",
-   "price": "Free",
-   "category": "Expo & fairs",
-   "desc": "A Christmas market at Fusion Park Restaurant, Maharajgunj: food, gifts, games and festive stalls, with live music by Samyog and Sujina. Saturday 19 December. Free entry.",
-   "url": "https://katajaam.com/events/qRs40663NZxshJU0u44F",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Sugar Jatra: East Meets West at Sugar KTM, Thamel",
-   "start": "2026-12-19T00:00:00+05:45",
-   "end": "2026-12-19T00:00:00+05:45",
-   "timed": false,
-   "venue": "Sugar KTM, JP Road, Thamel",
-   "city": "Kathmandu",
-   "price": "",
-   "category": "Art & culture",
-   "desc": "Night 3 of Sugar Jatra, the relaunch week of Sugar KTM (strictly hip hop) on JP Road, Thamel: East Meets West, a hip-hop night. The week runs Wed 16 (The Streets), Fri 18 (The Fashion.TV) and Sat 19 Dec (East Meets West). Start time not announced yet.",
-   "url": "https://katajaam.com/events/xaUFUjnCQX4u09zNUJoz",
    "sources": [
     "katajaam"
    ]
@@ -3420,5 +3345,5 @@
   "https://katajaam.com/dharan: 2 events in page data",
   "https://allevents.in/kathmandu/all: 0 events in page data"
  ],
- "updated": "2026-12-18 21:14 UTC"
+ "updated": "2026-12-19 00:38 UTC"
 }
