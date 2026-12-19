@@ -1,21 +1,6 @@
 {
  "events": [
   {
-   "title": "KTM Outdoor Fest 2026 at Suntakhan, Tarebhir",
-   "start": "2026-12-12T00:00:00+05:45",
-   "end": "2026-12-20T00:00:00+05:45",
-   "timed": false,
-   "venue": "Suntakhan, Tarebhir, Kathmandu",
-   "city": "Kathmandu",
-   "price": "",
-   "category": "Expo & fairs",
-   "desc": "The fourth KTM Outdoor Fest, a community-run outdoor festival at Suntakhan near Tarebhir, Kathmandu, 12 to 20 December: climbing, highlining, a backyard ultra, skateboarding, BMX, b-boying, calisthenics, art, music and poetry. Book a spot through the form linked in the organizer's bio.",
-   "url": "https://katajaam.com/events/JlL04ga3yRLiF2idfk4R",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
    "title": "Embodied Enlightenment: Samundra Man Singh Shrestha's Paubha Retrospective at Bodhisattva Gallery",
    "start": "2026-12-12T12:00:00+05:45",
    "end": "2026-12-21T19:00:00+05:45",
@@ -176,51 +161,6 @@
    "category": "Art & culture",
    "desc": "Sit in a circle with Newa women in Kirtipur and learn to shape yomari, the steamed rice-flour sweet filled with molasses and sesame. Rs. 3,000 per person includes the guided session, a yomari documentary screening, a samaye baji set, two yomari of your own making and a city tour on request.…",
    "url": "https://katajaam.com/events/E4Eslympn65psCHNTYru",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Beyond Time Zones: Building a Smarter System of Work for Global Teams",
-   "start": "2026-12-20T00:00:00+05:45",
-   "end": "2026-12-20T00:00:00+05:45",
-   "timed": true,
-   "venue": "Kathmandu Marriott Hotel, Manakamana Marg, Kathmandu",
-   "city": "Kathmandu",
-   "price": "Free",
-   "category": "Other",
-   "desc": "Join Atlassian Community Kathmandu to explore strategies for seamless collaboration across time zones, featuring expert insights on asynchronous communication, ownership, and productivity for global teams.",
-   "url": "https://katajaam.com/events/nepvents_cmxabsihb0004eiec5u2ymxrr",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "KJC Winter Camp 2026 for Kids at Kathmandu Jazz Conservatory, Jhamsikhel",
-   "start": "2026-12-20T00:00:00+05:45",
-   "end": "2026-12-20T00:00:00+05:45",
-   "timed": false,
-   "venue": "Kathmandu Jazz Conservatory, Jhamsikhel, Lalitpur",
-   "city": "Kathmandu",
-   "price": "NPR 13,500",
-   "category": "Family & kids",
-   "desc": "Kathmandu Jazz Conservatory's 11-day winter camp for children, 20 to 31 December in Jhamsikhel: choir, rhythm and percussion, an introduction to instruments, music writing, art, yoga, a screening of Disney's Fantasia and a one-day outing. Fees: early bird NPR 13,500, regular NPR 15,000; food and…",
-   "url": "https://katajaam.com/events/DOdNfDM354N1x3PQN8CS",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Rooted in Grace: Solo Mithila Art Exhibition by Manisha Shah at Mandala Theatre",
-   "start": "2026-12-20T00:00:00+05:45",
-   "end": "2026-12-20T00:00:00+05:45",
-   "timed": false,
-   "venue": "Mandala Theatre, Thapagaun, Anamnagar, Kathmandu",
-   "city": "Kathmandu",
-   "price": "",
-   "category": "Art & culture",
-   "desc": "A solo exhibition of contemporary Mithila art by Manisha Shah (@modern_mithilaart) at Mandala Theatre, Thapagaun, New Baneshwor, opening 20 December. Daily hours, closing date and entry not announced yet.",
-   "url": "https://katajaam.com/events/tHw6B7La4iCNL3drgYt5",
    "sources": [
     "katajaam"
    ]
@@ -2505,5 +2445,5 @@
   "https://katajaam.com/dharan: 1 events in page data",
   "https://allevents.in/kathmandu/all: 0 events in page data"
  ],
- "updated": "2026-12-19 18:32 UTC"
+ "updated": "2026-12-19 22:21 UTC"
 }
