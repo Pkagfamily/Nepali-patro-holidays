@@ -91,36 +91,6 @@
    ]
   },
   {
-   "title": "Temple Run — Monday Run Club",
-   "start": "2026-12-21T06:15:00+05:45",
-   "end": "2026-12-21T06:15:00+05:45",
-   "timed": true,
-   "venue": "Salesberry Tower, Maharajgunj, Kathmandu",
-   "city": "Kathmandu",
-   "price": "Free",
-   "category": "Sports & fitness",
-   "desc": "Temple Run's weekly Monday morning run from Salesberry Tower, Maharajgunj (opposite the American Embassy). Choose 5 km or 10 km among the temples and trees towards Budhanilkantha. Run flow on Temple Run's poster: 6:00 AM arrival and registration, 6:15 warm-up by the Nepal Police Academy, 6:30 run…",
-   "url": "https://katajaam.com/events/gXUS5QgdEl4pehTyqPpT",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Nepal vs Kuwait: ICC Men's Cricket World Cup Qualifier Play-off at TU Cricket Ground, Kirtipur",
-   "start": "2026-12-21T09:00:00+05:45",
-   "end": "2026-12-21T09:00:00+05:45",
-   "timed": true,
-   "venue": "TU Cricket Ground, TU Rd, Kirtipur, Nepal",
-   "city": "Kathmandu",
-   "price": "",
-   "category": "Sports & fitness",
-   "desc": "Get ready for an exciting international cricket showdown as Nepal takes on Kuwait in the ICC Men's Cricket World Cup Qualifier Play-Off 2026! Join fellow cricket fans on 21 December 2026 and cheer for Team Nepal as they face Kuwait in an exciting cricket encounter in Kathmandu. Experience the…",
-   "url": "https://katajaam.com/events/eticketnepal_878",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
    "title": "Anime Revisit Big Screen: Tokyo Godfathers at AMPM Pub",
    "start": "2026-12-21T17:15:00+05:45",
    "end": "2026-12-21T17:15:00+05:45",
@@ -146,6 +116,21 @@
    "category": "Other",
    "desc": "Kathmandu Toastmasters Club, Nepal's first Toastmasters club (Club 8112), meets every Monday evening: prepared speeches, table topics and evaluations, with guests welcome to watch or take part. The week's theme and speakers are posted on @kathmandutoastmastersclub a day or two before. Monday, 5:30…",
    "url": "https://katajaam.com/events/KzABJ65I8AU8Nco4QtKi",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Monday Night Live Music Ft. Strings Band | Shisha Lounge & Bar, Thamel",
+   "start": "2026-12-21T20:00:00+05:45",
+   "end": "2026-12-21T20:00:00+05:45",
+   "timed": true,
+   "venue": "Shisha Lounge and Bar, Thamel, Kathmandu",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Music",
+   "desc": "# Enjoy live music, delicious food, refreshing cocktails and amazing vibes as Strings Band takes the stage for an unforgettable Monday night, starting at 8 PM at Shisha Lounge & Bar! ## Dinner, Cocktails, Vibes & Live Music All you need for a Thamel Night",
+   "url": "https://katajaam.com/events/IEyLBWIbljJYN8kQkBxP",
    "sources": [
     "katajaam"
    ]
@@ -3017,9 +3002,9 @@
   }
  ],
  "sources": [
-  "https://katajaam.com/events/near-me: 214 events in page data",
-  "https://katajaam.com/events/nepal: 214 events in page data",
-  "https://katajaam.com/events/free-this-week: 35 events in page data",
+  "https://katajaam.com/events/near-me: 215 events in page data",
+  "https://katajaam.com/events/nepal: 215 events in page data",
+  "https://katajaam.com/events/free-this-week: 36 events in page data",
   "https://katajaam.com/events/concerts: 71 events in page data",
   "https://katajaam.com/events/expos-kathmandu: 15 events in page data",
   "https://katajaam.com/events: 20 events in page data",
@@ -3030,5 +3015,5 @@
   "https://katajaam.com/dharan: 1 events in page data",
   "https://allevents.in/kathmandu/all: 0 events in page data"
  ],
- "updated": "2026-12-20 22:35 UTC"
+ "updated": "2026-12-21 09:09 UTC"
 }
