@@ -1,51 +1,6 @@
 {
  "events": [
   {
-   "title": "PanaPanaMa (पानापानामा): The December Show by Euta Swatantra Prayash",
-   "start": "2026-12-17T17:00:00+05:45",
-   "end": "2027-01-14T17:00:00+05:45",
-   "timed": true,
-   "venue": "Pulchowk, Lalitpur (exact spot shared on booking)",
-   "city": "Kathmandu",
-   "price": "NPR 300",
-   "category": "Art & culture",
-   "desc": "A new Nepali play by Euta Swatantra Prayash (Playing Spaces), staged for only 16 people a show, every evening at 5 PM except Wednesdays from 17 December to 14 January. Tickets NPR 300; special NPR 150 shows on 17 Dec (Poush 2), 25 Dec (Poush 10) and 1 Jan (Poush 17). The location is shared when you…",
-   "url": "https://katajaam.com/events/4rqJ8TwG3ATDp1Sen6ow",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Rastriya Aaudhyogik Byapar Mela - 2083",
-   "start": "2026-12-18T10:00:00+05:45",
-   "end": "2026-12-31T00:00:00+05:45",
-   "timed": true,
-   "venue": "BICC, Butwal",
-   "city": "Butwal",
-   "price": "NPR 70",
-   "category": "Expo & fairs",
-   "desc": "Experience the vibrant spirit of Nepal at the 5th National Industrial Trade Fair-2083, featuring the Festival of Agriculture & Tourism! Explore a diverse range of industrial products, agricultural innovations, local businesses, and tourism opportunities. Discover new products, connect with…",
-   "url": "https://katajaam.com/events/khalti_ET269HWL98S9",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "A Community Project: Exhibition Curated by Neda Haffari at Takpa Gallery, Lazimpat",
-   "start": "2026-12-20T11:00:00+05:45",
-   "end": "2027-01-09T18:00:00+05:45",
-   "timed": true,
-   "venue": "Takpa Gallery, Lazimpat, Kathmandu",
-   "city": "Kathmandu",
-   "price": "",
-   "category": "Art & culture",
-   "desc": "A Community Project, curated by Neda Haffari, brings together 50 artists from five micro-generations of Kathmandu's art scene. Every work is shown anonymously, laid out like a large card game in a maze-like installation with hidden compositional rules. Opened Sunday 20 December at Takpa Gallery,…",
-   "url": "https://katajaam.com/events/rPBKUd4TQ9ch3OBDezTA",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
    "title": "Tamu Lhochhar Mahotsav 2083 at Purano Tundikhel, Pokhara",
    "start": "2026-12-26T00:00:00+05:45",
    "end": "2026-12-30T00:00:00+05:45",
@@ -71,51 +26,6 @@
    "category": "Sports & fitness",
    "desc": "Architecture students from across Nepal play seven-a-side football (boys) and five-a-side basketball (girls) for a prize pool of over NPR 80,000. Saturday 26 to Tuesday 29 December at the Kathmandu University sports ground. Queries and registration: 9861052149.",
    "url": "https://katajaam.com/events/kXaCLJWYDBm4ZYtGhX6B",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Three-Day Knitting Workshop at Manjari, Patan",
-   "start": "2026-12-26T15:00:00+05:45",
-   "end": "2026-12-28T18:00:00+05:45",
-   "timed": true,
-   "venue": "Manjari: The House of Arts, Banglamukhi Marg, Patan",
-   "city": "Kathmandu",
-   "price": "NPR 2,999",
-   "category": "Art & culture",
-   "desc": "Learn to knit from the first stitch: knit and purl, increasing and decreasing, reading basic patterns and finishing. Saturday 26, Sunday 27 and Monday 28 December, 3 to 6 PM each day. NPR 2,999, all materials included. Phone: 9761121123.",
-   "url": "https://katajaam.com/events/EKvMx6QVCW2edA1ULV11",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Jiudo Manchhe (जिउँदो मान्छे) at Mandala Theatre, Thapagaun: Every Evening Except Monday",
-   "start": "2026-12-26T17:15:00+05:45",
-   "end": "2027-01-17T18:35:00+05:45",
-   "timed": true,
-   "venue": "Mandala Theatre, Thapagaun, New Baneshwor, Kathmandu",
-   "city": "Kathmandu",
-   "price": "NPR 500",
-   "category": "Art & culture",
-   "desc": "A comic satire: Junge, who is very much alive, is summoned to the court of Yamaraj because of a mistake in the records of the dead, and refuses to go quietly. Directed by Prabin Khatiwada. 80 minutes. It plays at 5:15 PM every day until Sunday 17 January, except Mondays, with an extra 1:15 PM show…",
-   "url": "https://katajaam.com/events/LaQ7VTR67wSJe0SxdG4b",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "In Tandem: Shared Spaces and Individual Journeys, Exhibition at Taragaon Next, Boudha",
-   "start": "2026-12-27T10:00:00+05:45",
-   "end": "2027-02-14T17:30:00+05:45",
-   "timed": true,
-   "venue": "Taragaon Next, Boudha, Kathmandu",
-   "city": "Kathmandu",
-   "price": "NPR 300",
-   "category": "Art & culture",
-   "desc": "An exhibition curated by Roshan Mishra, by pairs of artists who share their lives and working spaces: Rukumani Shrestha and Shree Bhakta Prajapati, Ishan Pariyar and Sabita Dangol, Anisha Maharjan and Laxman Bazra Lama. Open every day from 10 AM to 5:30 PM until Sunday 14 February 2027 at Taragaon…",
-   "url": "https://katajaam.com/events/FKhRqtmCc1tvsArMJN23",
    "sources": [
     "katajaam"
    ]
@@ -181,36 +91,6 @@
    ]
   },
   {
-   "title": "Book Exhibition 2083 at Omega International College, Kumaripati",
-   "start": "2026-12-28T11:30:00+05:45",
-   "end": "2026-12-28T11:30:00+05:45",
-   "timed": true,
-   "venue": "Omega International College, Kumaripati, Lalitpur",
-   "city": "Kathmandu",
-   "price": "",
-   "category": "Art & culture",
-   "desc": "A one-day book exhibition at Omega College in Kumaripati, on Monday 28 December from 11:30 AM. For details, call 01-5408653.",
-   "url": "https://katajaam.com/events/ogqRIT23qcuGIlmUWu7q",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Media Literacy: Workshop and Panel Discussion at Goethe-Zentrum Kathmandu",
-   "start": "2026-12-28T13:00:00+05:45",
-   "end": "2026-12-28T13:00:00+05:45",
-   "timed": true,
-   "venue": "Goethe-Zentrum Kathmandu",
-   "city": "Kathmandu",
-   "price": "",
-   "category": "Art & culture",
-   "desc": "How do we know what to believe? Voices from traditional media, fact-checking and social media talk about how news is made and shared in Nepal, followed by a hands-on workshop on checking sources and spotting misinformation. Hosted by Natalie Sablowski. Monday 28 December, 1 to 6 PM. Open to…",
-   "url": "https://katajaam.com/events/cVVzY2VDBd0xmk4hTWBj",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
    "title": "Git & GitHub Workshop by PDSC at Pulchowk Campus",
    "start": "2026-12-28T14:00:00+05:45",
    "end": "2026-12-29T16:00:00+05:45",
@@ -221,81 +101,6 @@
    "category": "Art & culture",
    "desc": "A beginner's workshop on Git and GitHub, the tools people use to track code changes and build software together. It runs over two afternoons, Monday 28 and Tuesday 29 December, from 2 PM to 4 PM each day. It is free; register on Luma.",
    "url": "https://katajaam.com/events/r51Ny89fxfcEYUJvyieF",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Civil Talk Series: Panel Discussion by CESS-Nepal at Pulchowk Campus",
-   "start": "2026-12-28T15:30:00+05:45",
-   "end": "2026-12-28T15:30:00+05:45",
-   "timed": true,
-   "venue": "F-Hall, Department of Civil Engineering, Pulchowk Campus, Lalitpur",
-   "city": "Kathmandu",
-   "price": "",
-   "category": "Talks & tech",
-   "desc": "Four civil engineers talk about where the degree can take you: a government officer from the Department of Roads, a researcher, a consultant and an entrepreneur. The speakers are Ashim Paudel, Rajan K.C., Aditya Khanal and Balkrishna Pangeni. It is part of AADHAR 2083, the students' national civil…",
-   "url": "https://katajaam.com/events/tiIlg2H3wfDpblDqQWUO",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Teen Ghumti (तीन घुम्ती): Monday 28 December Shows at Kantipur Theatre, Gairidhara",
-   "start": "2026-12-28T17:00:00+05:45",
-   "end": "2026-12-28T17:00:00+05:45",
-   "timed": true,
-   "venue": "Kantipur Theatre, Gairidhara, Kathmandu",
-   "city": "Kathmandu",
-   "price": "NPR 500",
-   "category": "Art & culture",
-   "desc": "B.P. Koirala's novel Teen Ghumti on stage: Indramaya, Pitambar and Ramesh, and the choices love, marriage and freedom put in front of them. Adapted by Rima K.C., directed by Sunaina Panthi. 90 minutes. Monday 28 December, two shows: 1 PM and 5 PM. Tickets NPR 500, students 300, special seats 1,000.…",
-   "url": "https://katajaam.com/events/ykci9TgwkN7NmQ31wEk3",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Kathmandu Toastmasters Club: Weekly Meeting at Ananda Bhumi Events",
-   "start": "2026-12-28T17:30:00+05:45",
-   "end": "2026-12-28T17:30:00+05:45",
-   "timed": true,
-   "venue": "Ananda Bhumi Events, New Baneshwor",
-   "city": "Kathmandu",
-   "price": "",
-   "category": "Other",
-   "desc": "Kathmandu Toastmasters Club, Nepal's first Toastmasters club (Club 8112), meets every Monday evening: prepared speeches, table topics and evaluations, with guests welcome to watch or take part. The week's theme and speakers are posted on @kathmandutoastmastersclub a day or two before. Monday, 5:30…",
-   "url": "https://katajaam.com/events/UaVMgNaDqmsZmJX4H0G8",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "American Beauty: Outdoor Movie Night at Movie Garden Pokhara",
-   "start": "2026-12-28T19:00:00+05:45",
-   "end": "2026-12-28T19:00:00+05:45",
-   "timed": true,
-   "venue": "Movie Garden, Lakeside, Pokhara",
-   "city": "Pokhara",
-   "price": "",
-   "category": "Art & culture",
-   "desc": "American Beauty under the stars at Movie Garden, the open-air cinema above Lakeside, Pokhara. A Mumford & Sons concert film follows at 9:30 PM. Warm blankets are free. Monday 28 December, 7 PM.",
-   "url": "https://katajaam.com/events/hwdYM3QwkVYTowiWpOyR",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Escape Night at XO Club, Thamel",
-   "start": "2026-12-28T22:00:00+05:45",
-   "end": "2026-12-28T22:00:00+05:45",
-   "timed": true,
-   "venue": "XO Club, Chaksibari Marga, Thamel",
-   "city": "Kathmandu",
-   "price": "",
-   "category": "Other",
-   "desc": "DJs Suman, Utsav Muktan, Palden, Mingmar and Chyangba play Escape Night at XO Club in Thamel. Monday 28 December, 10 PM onwards. Reservations on 9709157083 or 9709157071.",
-   "url": "https://katajaam.com/events/1XlUxhQUEZYv60Uy81nf",
    "sources": [
     "katajaam"
    ]
@@ -1516,6 +1321,21 @@
    ]
   },
   {
+   "title": "New Year's Eve Set Dinner at La Hacienda, Moxy Kathmandu",
+   "start": "2026-12-31T17:30:00+05:45",
+   "end": "2026-12-31T17:30:00+05:45",
+   "timed": true,
+   "venue": "La Hacienda, Moxy Kathmandu, Naxal",
+   "city": "Kathmandu",
+   "price": "NPR 5,500",
+   "category": "Art & culture",
+   "desc": "La Hacienda, the Latin American restaurant at Moxy Kathmandu, serves a four-course set dinner on New Year's Eve, with one round of bubbly included. Thursday 31 December, 5:30 PM to 10 PM. NPR 5,500 nett a person. Book a table: 9707093304.",
+   "url": "https://katajaam.com/events/RW2NvusRtMCXynAVsvPt",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Carte Blanche to Nepali Filmmakers: Kagaz, Screw Up and Madhu Madan at Alliance Française, Pulchowk",
    "start": "2026-12-31T17:30:00+05:45",
    "end": "2026-12-31T17:30:00+05:45",
@@ -1786,6 +1606,21 @@
    ]
   },
   {
+   "title": "New Year's Eve with Rasaranga at Backyard Brew, Hattiban",
+   "start": "2026-12-31T18:00:00+05:45",
+   "end": "2026-12-31T18:00:00+05:45",
+   "timed": true,
+   "venue": "Backyard Brew, Hattiban, Lalitpur",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "Rasaranga play live at Backyard Brew in Hattiban to welcome 2027. Thursday 31 December, 6 PM onwards. Table reservations on 9708077555.",
+   "url": "https://katajaam.com/events/yqpFUSw6fYugoFcHtpwf",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "New Year's Eve 2026: Rachana Dahal & VZN Live at Campachaur, Chitwan",
    "start": "2026-12-31T18:00:00+05:45",
    "end": "2026-12-31T18:00:00+05:45",
@@ -1871,6 +1706,21 @@
    "category": "Music",
    "desc": "Abhishek Karki sings live on New Year's Eve at Evoke in Jhamsikhel. Thursday 31 December, from 6:30 PM. Free entry.",
    "url": "https://katajaam.com/events/inUDAT0Khi8Gpru4puu0",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "New Year's Eve Dinner with Strangers by The Social Club at Cafeophilia, Paknajol",
+   "start": "2026-12-31T18:30:00+05:45",
+   "end": "2026-12-31T18:30:00+05:45",
+   "timed": true,
+   "venue": "Cafeophilia, Paknajol, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Other",
+   "desc": "One long table and a room of people who have not met yet: The Social Club's New Year's Eve dinner at Cafeophilia, Paknajol. Seats are limited and you register through the link in their bio. Thursday 31 December, 6:30 PM onwards.",
+   "url": "https://katajaam.com/events/ppek9eJBomGgDJjprM1o",
    "sources": [
     "katajaam"
    ]
@@ -2078,8 +1928,8 @@
    "venue": "Moxy Kathmandu, Naxal",
    "city": "Kathmandu",
    "price": "NPR 8,999",
-   "category": "Art & culture",
-   "desc": "Moxy Kathmandu starts New Year's Eve with dinner at the Moxy Bar & Kitchen and moves up to Cariño for the countdown party. The dress code: like your ex is watching. Thursday 31 December, dinner from 7 PM. NPR 8,999 nett a person, with a drinks package from 8 PM until the countdown. The hotel's…",
+   "category": "Music",
+   "desc": "Moxy Kathmandu starts New Year's Eve with dinner at the Moxy Bar & Kitchen and moves up to Cariño for the countdown party. The dress code: like your ex is watching. Thursday 31 December, dinner from 7 PM. Two prices, both nett a person: - NPR 8,999: dinner and the countdown party, with a drinks…",
    "url": "https://katajaam.com/events/FmerHLzeeOPegxZIwLS7",
    "sources": [
     "katajaam"
@@ -3856,6 +3706,21 @@
    ]
   },
   {
+   "title": "5K Fun Run by Patan Running Club from Jyapu Samaj, Bholdhoka",
+   "start": "2027-01-09T00:00:00+05:45",
+   "end": "2027-01-09T00:00:00+05:45",
+   "timed": false,
+   "venue": "Jyapu Samaj, Bholdhoka, Lalitpur",
+   "city": "Kathmandu",
+   "price": "NPR 300",
+   "category": "Sports & fitness",
+   "desc": "A 5K fun run by Patan Running Club with Nepal Dynamic Running Club, starting from Jyapu Samaj at Bholdhoka. All ages and all paces. Saturday 9 January (Poush 25). The start time is not announced yet. NPR 300 with an event tee and bib; 150 places. Message @prc_patanrunningclub to register.",
+   "url": "https://katajaam.com/events/XvQ8AOHZ2Z5MNnYCu1NE",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Tuyumati: Newa Film, Theatre, Music and Dance at Maru Dhoka",
    "start": "2027-01-09T00:00:00+05:45",
    "end": "2027-01-09T00:00:00+05:45",
@@ -3866,6 +3731,21 @@
    "category": "Art & culture",
    "desc": "Ward 19's art, culture and film festival comes to Maru Dhoka on Saturday 9 January with Tuyumati, a Nepal Bhasa film set in London, along with theatre, music and dance.",
    "url": "https://katajaam.com/events/i9rUBKB5I8Rbt3LLRBLC",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "BIC Hackathon V5.0",
+   "start": "2027-01-09T00:00:00+05:45",
+   "end": "2027-01-11T00:00:00+05:45",
+   "timed": false,
+   "venue": "Boston International College, Bharatpur-10, Chitwan, Chitwan",
+   "city": "Chitwan",
+   "price": "NPR 2,000",
+   "category": "Talks & tech",
+   "desc": "BIC Hackathon V5.0 invites Nepal’s +2 and bachelor students to build resilient tech solutions over 48 hours, competing for an NPR 80,000 prize at Boston International College.",
+   "url": "https://katajaam.com/events/nepvents_cmwz7ledu0002kex8y5gpcdwh",
    "sources": [
     "katajaam"
    ]
@@ -4001,6 +3881,21 @@
    "category": "Other",
    "desc": "Season 3 of the Everest Women's Volleyball League at the Covered Hall, Tripureshwor. 15 to 24 January 2027 (Magh 1 to 10). Fixtures and tickets not announced yet.",
    "url": "https://katajaam.com/events/QYQHCgdg5e4qZzSW5iOj",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Annual Social Hackathon",
+   "start": "2027-01-15T00:00:00+05:45",
+   "end": "2027-01-15T00:00:00+05:45",
+   "timed": false,
+   "venue": "Techspire College, New Baneshwor, Kathmandu, Kathmandu",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Talks & tech",
+   "desc": "Join Techspire College's Annual Social Hackathon to build offline disaster communication tools. Students and innovators from all over Nepal prototype for one month, sprint 48 hours and pitch.",
+   "url": "https://katajaam.com/events/nepvents_cmxyefgnn0004dxdf6kp0zrxo",
    "sources": [
     "katajaam"
    ]
@@ -4321,6 +4216,21 @@
    ]
   },
   {
+   "title": "IT Meet 2026 at Kathmandu University, Dhulikhel",
+   "start": "2027-01-25T00:00:00+05:45",
+   "end": "2027-01-25T00:00:00+05:45",
+   "timed": false,
+   "venue": "Kathmandu University, Dhulikhel",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Expo & fairs",
+   "desc": "The yearly tech meet run by the Kathmandu University Computer Club. The main day is Monday 25 January at the Dhulikhel campus: project exhibition, panel discussion, mock placement interviews, a career fair, an IT quiz, blood donation and an acoustic night. Smaller events come first: EmpowerHER on…",
+   "url": "https://katajaam.com/events/nepvents_cmxwsjqsv0004d7ivylz3q6xd",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "2nd Bhaktapur International Trade Fair 2027 at Sallaghari, Bhaktapur",
    "start": "2027-01-27T10:00:00+05:45",
    "end": "2027-01-31T18:00:00+05:45",
@@ -4517,18 +4427,18 @@
   }
  ],
  "sources": [
-  "https://katajaam.com/events/near-me: 336 events in page data",
-  "https://katajaam.com/events/nepal: 336 events in page data",
-  "https://katajaam.com/events/free-this-week: 39 events in page data",
-  "https://katajaam.com/events/concerts: 84 events in page data",
-  "https://katajaam.com/events/expos-kathmandu: 18 events in page data",
+  "https://katajaam.com/events/near-me: 329 events in page data",
+  "https://katajaam.com/events/nepal: 329 events in page data",
+  "https://katajaam.com/events/free-this-week: 38 events in page data",
+  "https://katajaam.com/events/concerts: 85 events in page data",
+  "https://katajaam.com/events/expos-kathmandu: 14 events in page data",
   "https://katajaam.com/events: 20 events in page data",
-  "https://katajaam.com/events/this-weekend: 74 events in page data",
-  "https://katajaam.com/lalitpur: 63 events in page data",
+  "https://katajaam.com/events/this-weekend: 71 events in page data",
+  "https://katajaam.com/lalitpur: 61 events in page data",
   "https://katajaam.com/bhaktapur: 7 events in page data",
-  "https://katajaam.com/pokhara: 22 events in page data",
+  "https://katajaam.com/pokhara: 21 events in page data",
   "https://katajaam.com/dharan: 2 events in page data",
   "https://allevents.in/kathmandu/all: 0 events in page data"
  ],
- "updated": "2026-12-28 08:32 UTC"
+ "updated": "2026-12-28 20:17 UTC"
 }
