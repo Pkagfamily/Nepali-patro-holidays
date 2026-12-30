@@ -76,21 +76,6 @@
    ]
   },
   {
-   "title": "National Level CADATHON 2083 at Pulchowk Campus",
-   "start": "2026-12-30T09:00:00+05:45",
-   "end": "2026-12-30T09:00:00+05:45",
-   "timed": true,
-   "venue": "Pulchowk Campus, Pulchowk, Lalitpur",
-   "city": "Kathmandu",
-   "price": "NPR 2,000",
-   "category": "Other",
-   "desc": "A one-day CAD design competition for civil engineering students, using AutoCAD and Civil 3D, from 9 AM to 5 PM on Wednesday 30 December. The prizes add up to NPR 40,000. Entry is NPR 2,000, or NPR 1,200 for Pulchowk Campus students, with lunch and snacks included. Scan the QR code on the poster to…",
-   "url": "https://katajaam.com/events/2w4OMRjt7spIvIr3nh3P",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
    "title": "Artistic Identity & Research: A Global South Perspective, Free Music Seminar at KU Department of Music, Tripureshwor",
    "start": "2026-12-30T14:00:00+05:45",
    "end": "2026-12-30T14:00:00+05:45",
@@ -286,6 +271,21 @@
    ]
   },
   {
+   "title": "Rushan Shrestha Live at Trisara, Lazimpat",
+   "start": "2026-12-30T19:30:00+05:45",
+   "end": "2026-12-30T19:30:00+05:45",
+   "timed": true,
+   "venue": "Trisara, Lazimpat, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "Singer Rushan Shrestha plays an acoustic set in the garden at Trisara in Lazimpat. Wednesday 30 December, 7:30 PM.",
+   "url": "https://katajaam.com/events/01a2c5c5-00d5-7000-a1b8-af9dce809e1e",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Midweek Jazz by Le Piro at Jazz Upstairs",
    "start": "2026-12-30T20:00:00+05:45",
    "end": "2026-12-30T20:00:00+05:45",
@@ -296,6 +296,141 @@
    "category": "Music",
    "desc": "Midweek jazz: Le Piro at Jazz Upstairs, Lazimpat, on Wednesday 30 December, 8 to 10 PM, from the venue's December 2026 live music line-up. Donation-based entry.",
    "url": "https://katajaam.com/events/jJBYR0seYykpaFcp5ARk",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Countdown 2027: New Year's Eve with Pariwartan Band at London Pub, Durbar Marg",
+   "start": "2026-12-31T00:00:00+05:45",
+   "end": "2026-12-31T00:00:00+05:45",
+   "timed": false,
+   "venue": "London Pub, Durbarmarg",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "Pariwartan Band play live as London Pub on Durbar Marg counts down to 2027. Thursday 31 December. The start time is not announced yet; message @londonpub.ktm to book.",
+   "url": "https://katajaam.com/events/01a2c5b9-1102-7000-8709-7b178f520e99",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "The Final Pour: New Year's Eve with DJ Rose, DJ Bibek and DJ Aura at Siri Sky Bar, Thamel",
+   "start": "2026-12-31T00:00:00+05:45",
+   "end": "2026-12-31T00:00:00+05:45",
+   "timed": false,
+   "venue": "Siri Sky Bar, Thamel, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "DJ Rose, DJ Bibek and DJ Aura play the last night of 2026 over two floors at Siri Sky Bar in Thamel, presented by Kritya Vibe Events. Thursday 31 December. The start time is not announced yet; message @siri.skybar to book a table.",
+   "url": "https://katajaam.com/events/01a2c5b9-2031-7000-bcb3-73f87f041af2",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "New Year's Eve Countdown at Vanah, Boudha",
+   "start": "2026-12-31T00:00:00+05:45",
+   "end": "2026-12-31T00:00:00+05:45",
+   "timed": false,
+   "venue": "Vanah, Ramhiti-6, Boudha, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "Vanah in Ramhiti, Boudha counts down to 2027 with music, food and company, and an open invitation to join. Thursday 31 December. The start time is not announced yet; message @vanah_hospitality for a table.",
+   "url": "https://katajaam.com/events/01a2c5b9-2e4f-7000-9152-ba9500c032ec",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "New Year's Eve with The Eternity at Rolling Stones Rock Bar, Lakeside, Pokhara",
+   "start": "2026-12-31T00:00:00+05:45",
+   "end": "2026-12-31T00:00:00+05:45",
+   "timed": false,
+   "venue": "Rolling Stones Rock Bar, Lakeside Road, Pokhara",
+   "city": "Pokhara",
+   "price": "",
+   "category": "Music",
+   "desc": "The Eternity play live on the last night of 2026 at Rolling Stones Rock Bar in Lakeside. Thursday 31 December. The start time is not announced yet. Reservations: 9844359420, 9816655432 or 9824130614.",
+   "url": "https://katajaam.com/events/01a2c5b9-5c3f-7000-a0a3-954fc45bc013",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "New Year's Eve with Re-Magine Band at Maze Restaurant, Dhapasi",
+   "start": "2026-12-31T00:00:00+05:45",
+   "end": "2026-12-31T00:00:00+05:45",
+   "timed": false,
+   "venue": "Maze Restaurant & Bar, Dhapasi, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "Re-Magine Band play live at Maze Restaurant in Dhapasi, with sekuwa off the grill, for the last evening of 2026. Thursday 31 December. The start time is not announced yet. Reservations: 9869531796.",
+   "url": "https://katajaam.com/events/01a2c5b9-6a57-7000-ab26-d0b2d72cd942",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "New Year's Eve with Live Music and Bonfire at Height Restro, Maharajgunj",
+   "start": "2026-12-31T00:00:00+05:45",
+   "end": "2026-12-31T00:00:00+05:45",
+   "timed": false,
+   "venue": "Height Restro & Wellness, 12th Floor, Salesberry Tower, Maharajgunj, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "Live music, a bonfire and a four-course menu on the 12th floor of Salesberry Tower in Maharajgunj. Thursday 31 December. The start time is not announced yet. Reservations: 9705252025 or 01-4527222.",
+   "url": "https://katajaam.com/events/01a2c5b9-b811-7000-901e-7af3a8761e35",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "New Year's Eve with Freedy and the Grooves at DA Junction, Boudha",
+   "start": "2026-12-31T00:00:00+05:45",
+   "end": "2026-12-31T00:00:00+05:45",
+   "timed": false,
+   "venue": "DA Junction, Aradhana, Boudha, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "Freedy and the Grooves play live at DA Junction in Aradhana, near Pipalbot in Boudha, on the last night of 2026. Thursday 31 December. The start time is not announced yet.",
+   "url": "https://katajaam.com/events/01a2c5bc-0525-7000-811e-566004f2dd65",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "New Year's Eve Acoustic Session with Sujal Rai and Aakash Kulung at Hidden Garden, Dharan",
+   "start": "2026-12-31T00:00:00+05:45",
+   "end": "2026-12-31T00:00:00+05:45",
+   "timed": false,
+   "venue": "Hidden Garden, Putali Line, Dharan-9",
+   "city": "Dharan",
+   "price": "",
+   "category": "Music",
+   "desc": "Sujal Rai and Aakash Kulung play a live acoustic session at Hidden Garden on Putali Line, Dharan-9, for the last evening of the year. Thursday 31 December, in the evening. The start time is not announced yet.",
+   "url": "https://katajaam.com/events/01a2c5bc-2051-7000-8128-3b6c5d5df9e6",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "The Last Night: New Year's Eve with DJ Sunzoo, Aashik and Rose at Irish Pub, Lazimpat",
+   "start": "2026-12-31T00:00:00+05:45",
+   "end": "2026-12-31T00:00:00+05:45",
+   "timed": false,
+   "venue": "Irish Pub, Lazimpat, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "DJ Sunzoo, Aashik on sax, keyboard and vocals, and singer Rose play solo sets, in pairs and as a live trio for the last night of 2026 at Irish Pub in Lazimpat. The kitchen stays open until 1:30 AM. Thursday 31 December. The start time is not announced yet. Reservations: 9709077022.",
+   "url": "https://katajaam.com/events/01a2c5c2-c9e0-7000-8b7f-02b958975772",
    "sources": [
     "katajaam"
    ]
@@ -676,21 +811,6 @@
    ]
   },
   {
-   "title": "New Year's Eve with DJ Nani at Omnia The Club, Thamel",
-   "start": "2026-12-31T00:00:00+05:45",
-   "end": "2026-12-31T00:00:00+05:45",
-   "timed": false,
-   "venue": "Omnia The Club, Sanchayakosh, Thamel, Kathmandu",
-   "city": "Kathmandu",
-   "price": "NPR 1,500",
-   "category": "Music",
-   "desc": "DJ Nani is the guest for the last night of 2026 at Omnia The Club, the first of the club's two New Year nights. Thursday 31 December. The start time is not announced yet. Reservations on 9712092658.",
-   "url": "https://katajaam.com/events/je5I5iCZxMxZTx2jUIVE",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
    "title": "New Year's Eve with Symphony at Calm, Tangalwood",
    "start": "2026-12-31T00:00:00+05:45",
    "end": "2026-12-31T00:00:00+05:45",
@@ -976,6 +1096,21 @@
    ]
   },
   {
+   "title": "New Year's Eve above the Valley by Rush Cafe at Imperial Banquet, Chabahil",
+   "start": "2026-12-31T17:00:00+05:45",
+   "end": "2026-12-31T17:00:00+05:45",
+   "timed": true,
+   "venue": "Imperial Banquet, 9th Floor, KL Tower, Chabahil, Kathmandu",
+   "city": "Kathmandu",
+   "price": "NPR 2,260",
+   "category": "Music",
+   "desc": "Rush Cafe takes over Imperial Banquet, on the 9th floor of KL Tower in Chabahil, for New Year's Eve: Anahat Band, Prashant Ghale and DJ Aayan live, with a rooftop view and a midnight countdown. Thursday 31 December, from 5 PM (their latest post; an earlier one said 6). Tickets are NPR 2,260 with…",
+   "url": "https://katajaam.com/events/BjpvnulpnQ2gD8aqiZk3",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "New Year's Eve with Dhurba Shrestha at Tharu Kahula & The Farm Stay, Chitwan",
    "start": "2026-12-31T17:00:00+05:45",
    "end": "2026-12-31T17:00:00+05:45",
@@ -1036,6 +1171,21 @@
    ]
   },
   {
+   "title": "New Year's Eve 2027 at Club Nova, Thamel",
+   "start": "2026-12-31T17:00:00+05:45",
+   "end": "2026-12-31T17:00:00+05:45",
+   "timed": true,
+   "venue": "Club NOVA, Chaksibari Marg, Thamel, Kathmandu",
+   "city": "Kathmandu",
+   "price": "NPR 1,500",
+   "category": "Other",
+   "desc": "Club Nova says goodbye to 2026 and hello to 2027 on Thursday 31 December from 5 PM, with an exclusive set by Final Riff and DJs Niral, Punit, Kush, Nani, Marty Davitrix, Amu and An-Ish. Presented by Nazzu Entertainments and Tuborg. Tickets on Khalti: Gold NPR 1,500, Platinum NPR 2,500.…",
+   "url": "https://katajaam.com/events/d44wE7qw70yDeWgd4JMw",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "New Year's Eve Celebration 2027 at Aura, Dibyashwori Planning",
    "start": "2026-12-31T17:00:00+05:45",
    "end": "2026-12-31T17:00:00+05:45",
@@ -1066,7 +1216,7 @@
    ]
   },
   {
-   "title": "New Year's Eve with ST Man & Ekdev Limbu at the Pokhara Street Festival",
+   "title": "New Year's Eve with ST Man, Rato Rani & Mr D at the Pokhara Street Festival",
    "start": "2026-12-31T17:00:00+05:45",
    "end": "2026-12-31T17:00:00+05:45",
    "timed": true,
@@ -1074,7 +1224,7 @@
    "city": "Pokhara",
    "price": "NPR 500",
    "category": "Music",
-   "desc": "The ticketed New Year's Eve concert inside the 28th Pokhara Street Festival: ST Man and Ekdev Limbu live, DJ Valley and DJ Yukesh after them, and a midnight countdown with fireworks by Phewa. Thursday 31 December at Komagane Park, Lakeside, Pokhara. Early bird tickets are NPR 500 on Khalti. The…",
+   "desc": "The ticketed New Year's Eve concert inside the 28th Pokhara Street Festival: ST Man with DJ Jxxded, Rato Rani and Mr D live, DJ Panda after them, Prakash & The Eras opening, and a midnight countdown with fireworks by Phewa. Ekdev Limbu will not perform, for medical reasons; the organizers say all…",
    "url": "https://katajaam.com/events/khalti_ET26FWYLCR59",
    "sources": [
     "katajaam"
@@ -1156,6 +1306,51 @@
    ]
   },
   {
+   "title": "New Year's Eve with DJ Ashwin, DJ Quinn and DJ Lilly at VUE, Naxal",
+   "start": "2026-12-31T18:00:00+05:45",
+   "end": "2026-12-31T18:00:00+05:45",
+   "timed": true,
+   "venue": "VUE Eatery & Cocktail Bar, 5th Floor, Shrestha Tower, Nagpokhari Marg, Naxal, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "Three DJs on a rooftop in Naxal: DJ Ashwin, DJ Quinn and DJ Lilly take VUE into 2027, with festive cocktails. Thursday 31 December, 6 PM onwards. Reservations: 9801059647.",
+   "url": "https://katajaam.com/events/01a2c5b9-7fc8-7000-9f45-14138c424a0f",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "New Year's Eve with Shruti, Mrinal and Band at Delima Garden, Thamel",
+   "start": "2026-12-31T18:00:00+05:45",
+   "end": "2026-12-31T18:00:00+05:45",
+   "timed": true,
+   "venue": "Delima Garden, Saatghumti Marg, Thamel, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "Singers Shruti and Mrinal with Chris on keys, Kunal on drums and Kundan on guitar, live at Delima Garden for the last night of 2026. Thursday 31 December, 6 PM onwards at Saatghumti Marg, Thamel.",
+   "url": "https://katajaam.com/events/01a2c5b9-a998-7000-a465-ca20840f8e8b",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "New Year's Eve 2027 with Aarohan Shrestha at Up Hill Cafe, Chhauni",
+   "start": "2026-12-31T18:00:00+05:45",
+   "end": "2026-12-31T18:00:00+05:45",
+   "timed": true,
+   "venue": "Up Hill Cafe & Bar, Chhauni, Sitapaila, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "Aarohan Shrestha sings live at Up Hill Cafe & Bar in Chhauni, with a bonfire and a midnight countdown. Thursday 31 December, 6 PM onwards. Reservations: 9802200060.",
+   "url": "https://katajaam.com/events/01a2c5be-330f-7000-870d-ee0c84f9255f",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "New Year's Eve with The Walking Cloud at Bagaicha, Biratnagar",
    "start": "2026-12-31T18:00:00+05:45",
    "end": "2026-12-31T18:00:00+05:45",
@@ -1216,21 +1411,6 @@
    ]
   },
   {
-   "title": "New Year's Eve above the Valley by Rush Cafe at Imperial Banquet, Chabahil",
-   "start": "2026-12-31T18:00:00+05:45",
-   "end": "2026-12-31T18:00:00+05:45",
-   "timed": true,
-   "venue": "Imperial Banquet, 9th Floor, KL Tower, Chabahil, Kathmandu",
-   "city": "Kathmandu",
-   "price": "NPR 2,060",
-   "category": "Music",
-   "desc": "Rush Cafe takes over Imperial Banquet, on the 9th floor of KL Tower in Chabahil, for a New Year's Eve of live ghazal and Nepali pop with a buffet, a rooftop view and a midnight countdown. Its posts name Resham & Raga Band, Anahat Band, Prashant Ghale and DJ sets. Thursday 31 December, from 6 PM.…",
-   "url": "https://katajaam.com/events/BjpvnulpnQ2gD8aqiZk3",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
    "title": "New Year's Eve with Stereo Six at Gurkhas, Soalteemode",
    "start": "2026-12-31T18:00:00+05:45",
    "end": "2026-12-31T18:00:00+05:45",
@@ -1284,7 +1464,7 @@
    "city": "Kathmandu",
    "price": "",
    "category": "Music",
-   "desc": "Dinner, drinks and live violin in the courtyard at Dhokaima Cafe to end the year. Thursday 31 December, 6 PM onwards. Reservations on 9826490914.",
+   "desc": "Dinner, drinks and live violin by Kenisha Shrestha and Sunee Singh in the courtyard at Dhokaima Cafe to end the year. Thursday 31 December, 6 PM onwards. Reservations on 9826490914.",
    "url": "https://katajaam.com/events/KCmEHm9YUdgngQTFovT5",
    "sources": [
     "katajaam"
@@ -1417,7 +1597,7 @@
    "timed": true,
    "venue": "Orient Cafe, Durbar Marg, Kathmandu",
    "city": "Kathmandu",
-   "price": "",
+   "price": "Free",
    "category": "Music",
    "desc": "Udeshya Band play live at Orient Cafe on Durbar Marg to ring in 2027. Thursday 31 December, 6 PM onwards. Reservations: 01-5330890.",
    "url": "https://katajaam.com/events/hcwO8BlNSFaFDCqe9vos",
@@ -1661,6 +1841,36 @@
    "category": "Music",
    "desc": "Dreamland Gold Resort & Hotel sees in 2027 with Sunil & The Zappers live, DJ Mario, dance performances and an opening act by Prajjwal ft. Sanish, then lucky draws, the countdown and fireworks. Hosted by Ravi Rana. Thursday 31 December, 6:30 PM onwards. NPR 3,000 for one or NPR 5,500 a couple, with…",
    "url": "https://katajaam.com/events/zaus62N6nuGy7WukS8Px",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "New Year's Eve with DJ Dinace at Kandara Garden, Arubari",
+   "start": "2026-12-31T19:00:00+05:45",
+   "end": "2026-12-31T19:00:00+05:45",
+   "timed": true,
+   "venue": "Kandara Garden, Arubari, Kathmandu",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Music",
+   "desc": "DJ Dinace plays through to the countdown at Kandara Garden in Arubari. Thursday 31 December, 7 PM onwards. Free entry; reservations are open. He plays again on Friday 1 January from 4 PM.",
+   "url": "https://katajaam.com/events/01a2c5b9-8dc1-7000-a04b-0ae5d4acd89b",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Bodycount Reset, The Hoemas Aftermath: New Year's Eve at Vivi Kathmandu, Thamel",
+   "start": "2026-12-31T19:00:00+05:45",
+   "end": "2026-12-31T19:00:00+05:45",
+   "timed": true,
+   "venue": "Vivi Kathmandu, Thamel",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "Vivi Kathmandu follows its Christmas party, Hoemas, with a New Year's Eve night of music in Thamel. Thursday 31 December, 7 PM onwards.",
+   "url": "https://katajaam.com/events/01a2c5bc-1435-7000-81f0-478753c9b1cf",
    "sources": [
     "katajaam"
    ]
@@ -2071,21 +2281,6 @@
    ]
   },
   {
-   "title": "New Year's Eve with Finzok x Gauley Bhai at Supper Club, Thamel",
-   "start": "2026-12-31T19:00:00+05:45",
-   "end": "2026-12-31T19:00:00+05:45",
-   "timed": true,
-   "venue": "Supper Club, Gaas Baas Co., Chaksibari, Thamel, Kathmandu",
-   "city": "Kathmandu",
-   "price": "NPR 1,000",
-   "category": "Music",
-   "desc": "Supper Club sees out 2026 with Finzok and Gauley Bhai live, followed by a midnight disco with Supadupa and Aman. From 7 PM on Thursday 31 December, at Gaas Baas Co. in Thamel. Tickets are NPR 1,000; the presale ticket includes a Barahsinghe can, the door ticket is entry only. Reservations:…",
-   "url": "https://katajaam.com/events/lyD7YU6elEPOfJKvUx9T",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
    "title": "New Year's Eve Dinner on the Terrace Garden at Radisson Kathmandu, Lazimpat",
    "start": "2026-12-31T19:00:00+05:45",
    "end": "2026-12-31T19:00:00+05:45",
@@ -2311,6 +2506,36 @@
    ]
   },
   {
+   "title": "New Year's Eve with Neutrals Band at Doko Deli, Jhamsikhel",
+   "start": "2026-12-31T20:00:00+05:45",
+   "end": "2026-12-31T20:00:00+05:45",
+   "timed": true,
+   "venue": "Doko Deli, Jhamsikhel, Lalitpur",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "Neutrals Band play live at Doko Deli in Jhamsikhel until midnight on the last night of 2026. Thursday 31 December, 8 PM to midnight. Reservations: 9801046708.",
+   "url": "https://katajaam.com/events/01a2c5b9-3e01-7000-bf59-e59a57288e0a",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "New Year's Eve with DJ Aree, DJ Saiman and DJ Neer at Carter Bar, Thamel",
+   "start": "2026-12-31T20:00:00+05:45",
+   "end": "2026-12-31T20:00:00+05:45",
+   "timed": true,
+   "venue": "Carter by Sugar, Thamel, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "DJ Aree, DJ Saiman and DJ Neer play the countdown to 2027 at Carter Bar in Thamel, hosted by Fiza Yonzon and Sanket Bashyal. The dress code is sharp. Thursday 31 December, 8 PM onwards.",
+   "url": "https://katajaam.com/events/01a2c5c2-d78d-7000-8493-1b64876451d7",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "New Year's Eve with Full Dawn at Cafe Hut, Sauraha",
    "start": "2026-12-31T20:00:00+05:45",
    "end": "2026-12-31T20:00:00+05:45",
@@ -2336,36 +2561,6 @@
    "category": "Music",
    "desc": "DJ Black plays the rooftop bar at Mercure Kathmandu, with unlimited drinks, a BBQ, momos and a grill included. Thursday 31 December, 8 PM to 1 AM. NPR 9,999 per person or NPR 18,999 per couple, tax included. Ages 18 and over. Seats are limited: 9707093120.",
    "url": "https://katajaam.com/events/FUsFAvJi6YA92nzvxElc",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Skathi Takes Over Reggae Bar: New Year's Eve, Thamel",
-   "start": "2026-12-31T20:00:00+05:45",
-   "end": "2026-12-31T20:00:00+05:45",
-   "timed": true,
-   "venue": "Reggae Bar, Thamel, Kathmandu",
-   "city": "Kathmandu",
-   "price": "",
-   "category": "Music",
-   "desc": "Skathi brings its crew to Reggae Bar in Thamel for a four-night takeover, from Christmas to New Year. New Year's Eve is the third night: live music, drinks and snacks. Thursday 31 December, from 8 PM. The other nights are Thursday 24 and Friday 25 December and Friday 1 January.",
-   "url": "https://katajaam.com/events/VsN1YYtonbWTKi42ErRC",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "New Year's Eve with Dong at Sugar KTM, Thamel",
-   "start": "2026-12-31T20:00:00+05:45",
-   "end": "2026-12-31T20:00:00+05:45",
-   "timed": true,
-   "venue": "Sugar KTM, JP Road, Thamel",
-   "city": "Kathmandu",
-   "price": "NPR 990",
-   "category": "Other",
-   "desc": "Rapper Dong (@__dxng__) headlines Sugar KTM's New Year's Eve countdown on JP Road, Thamel. Thursday 31 December. Tickets on Khalti; start time and ticket prices not announced yet.",
-   "url": "https://katajaam.com/events/icdwBRlN2fLqwZAFWGig",
    "sources": [
     "katajaam"
    ]
@@ -2411,6 +2606,21 @@
    "category": "Music",
    "desc": "Live music and dinner to welcome 2027 at The Eden Loft in Yogikuti, Butwal. Thursday 31 December, 8 PM onwards. Call 9857076676 or 071-592476.",
    "url": "https://katajaam.com/events/wELGWee81vEH7DnXV8CZ",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Skathi Takes Over Reggae Bar: New Year's Eve, Thamel",
+   "start": "2026-12-31T20:30:00+05:45",
+   "end": "2026-12-31T20:30:00+05:45",
+   "timed": true,
+   "venue": "Reggae Bar, Thamel, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Other",
+   "desc": "Skathi brings its crew to Reggae Bar in Thamel for a four-night takeover, from Christmas to New Year. New Year's Eve is the third night: Strings Nepal play the main set, Bad Blokes open, and there is a countdown at midnight. Thursday 31 December, from 8:30 PM. The other nights are Thursday 24 and…",
+   "url": "https://katajaam.com/events/VsN1YYtonbWTKi42ErRC",
    "sources": [
     "katajaam"
    ]
@@ -2501,6 +2711,51 @@
    "category": "Music",
    "desc": "Stomping Monkeys and E-55 bring in 2027 with dark forest and psychedelic trance: Myk Mantra, Ay Psylien, DJ Phuchhey, AHK, DJ Syd, Monkey Business, Subtlesenses and Tshering. Thursday 31 December, 10 PM onwards.",
    "url": "https://katajaam.com/events/tjs9alKaxQN3y9tcf2mo",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "New Year's Day Live Music, Bonfire and BBQ at Ban Jungle Adventure, Panchmane",
+   "start": "2027-01-01T00:00:00+05:45",
+   "end": "2027-01-01T00:00:00+05:45",
+   "timed": false,
+   "venue": "Ban Jungle Adventure, Panchmane, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "Live music, a bonfire and a BBQ in the forest at Panchmane, on the first night of 2027. Friday 1 January, in the evening. The start time is not announced yet. Bookings: 9851166328.",
+   "url": "https://katajaam.com/events/01a2c5b9-e428-7000-a5da-326f4e5074eb",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "New Year 2027 with Rewind Live at Shikali Resort, Khokana",
+   "start": "2027-01-01T00:00:00+05:45",
+   "end": "2027-01-01T00:00:00+05:45",
+   "timed": false,
+   "venue": "Shikali Resort, Khokana, Lalitpur",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "Rewind play live at Shikali Resort in Sano Khokana, with a festive feast, on the first day of 2027. Friday 1 January. The start time is not announced yet. Reservations: 9802855391 or 9813783113.",
+   "url": "https://katajaam.com/events/01a2c5b9-f330-7000-a9f7-07ef6d729aeb",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "New Year's Day with Alpha Band at Maze Restaurant, Dhapasi",
+   "start": "2027-01-01T00:00:00+05:45",
+   "end": "2027-01-01T00:00:00+05:45",
+   "timed": false,
+   "venue": "Maze Restaurant & Bar, Dhapasi, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "Alpha Band play live at Maze Restaurant in Dhapasi on the first evening of 2027. Friday 1 January. The start time is not announced yet. Reservations: 9869531796.",
+   "url": "https://katajaam.com/events/01a2c5ba-bee5-7000-abdf-89acff65e95f",
    "sources": [
     "katajaam"
    ]
@@ -2641,21 +2896,6 @@
    ]
   },
   {
-   "title": "80s Kids Rock Fever: Bibhor & Antardhyan at Blue Note Cafe, Sanepa",
-   "start": "2027-01-01T00:00:00+05:45",
-   "end": "2027-01-01T00:00:00+05:45",
-   "timed": false,
-   "venue": "Blue Note Cafe, Sanepa, Lalitpur",
-   "city": "Kathmandu",
-   "price": "NPR 1,000",
-   "category": "Family & kids",
-   "desc": "Bibhor & Antardhyan open 2027 with a night of live '80s rock 'n' roll at Blue Note Cafe, Sanepa. Friday 1 January. NPR 1,000 with one welcome drink (beer, juice or energy drink). Tickets on WhatsApp: 9823248583, 9813432444 or 9768726933. Start time not announced yet.",
-   "url": "https://katajaam.com/events/v8suKvnqE0jeQfwdI3LG",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
    "title": "New Year 2027 Live Music and BBQ at Old House, Kathmandu",
    "start": "2027-01-01T00:00:00+05:45",
    "end": "2027-01-01T00:00:00+05:45",
@@ -2664,7 +2904,7 @@
    "city": "Kathmandu",
    "price": "",
    "category": "Music",
-   "desc": "Live music and a BBQ with night views over the city at Old House. The start time is not announced yet. Reservations: 9761703012 or 9828290989.",
+   "desc": "Live music and a BBQ with night views over the city at Old House. Their post gives the date as 1 January 2027 and also calls it the last night of 2026, so call to confirm the night before you go. The start time is not announced yet. Reservations: 9761703012 or 9828290989.",
    "url": "https://katajaam.com/events/x4DU2krqqJDQ0mZ6zeM4",
    "sources": [
     "katajaam"
@@ -2709,7 +2949,7 @@
    "city": "Kathmandu",
    "price": "NPR 500",
    "category": "Sports & fitness",
-   "desc": "A 5 km run in national and cultural dress, from Basantapur Durbar Square to Krishna Mandir in Patan Durbar Square, for National Dress and International Topi Day. Friday 1 January 2027. Report at 6 AM, race starts at 7 AM. Registration NPR 500, open till 29 December. Cash prizes for runners in…",
+   "desc": "A 5 km run in national and cultural dress, from Basantapur Durbar Square to Krishna Mandir in Patan Durbar Square, for National Dress Day and International Nepali Topi Day. Friday 1 January 2027. Report at 6 AM, race starts at 7 AM. Registration NPR 500, online, 300 places. Every finisher gets a…",
    "url": "https://katajaam.com/events/LY0bPXmfDEaQXdBSy0a9",
    "sources": [
     "katajaam"
@@ -2741,21 +2981,6 @@
    "category": "Art & culture",
    "desc": "Brunch in the garden and a traditional sukul bhoj by the mud house, with strawberry picking, drink making, tree planting, farm animals and painting. Friday 1 January, 11 AM to 5 PM. NPR 2,200 per person. Book on 9851241548.",
    "url": "https://katajaam.com/events/4aFaz00snDfKk2JojOxS",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Panda Pickleball Grand Opening at Nakhipot, Lalitpur",
-   "start": "2027-01-01T11:30:00+05:45",
-   "end": "2027-01-01T11:30:00+05:45",
-   "timed": true,
-   "venue": "Panda Pickleball House, Kantipur Colony, Street 7, Nakhipot, Lalitpur",
-   "city": "Kathmandu",
-   "price": "Free",
-   "category": "Music",
-   "desc": "Panda Pickleball House opens its doors on New Year's Day with pickleball, food stalls, games and live music. Friday 1 January 2027, 11:30 AM onwards, with live music from 5 to 7 PM. Free entry. Kantipur Colony, Street 7, Nakhipot. Call or WhatsApp: 9851326748, 9815322175.",
-   "url": "https://katajaam.com/events/B3BedpKQqXYVV0hBhFvp",
    "sources": [
     "katajaam"
    ]
@@ -2806,6 +3031,21 @@
    ]
   },
   {
+   "title": "Panda Pickleball Grand Opening at Nakhipot, Lalitpur",
+   "start": "2027-01-01T15:00:00+05:45",
+   "end": "2027-01-01T15:00:00+05:45",
+   "timed": true,
+   "venue": "Panda Pickleball House, Kantipur Colony, Street 7, Nakhipot, Lalitpur",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Music",
+   "desc": "Panda Pickleball House opens its doors on New Year's Day with pickleball, food stalls, games and live music. Friday 1 January 2027, 3 PM onwards (their newest post; one from Tuesday said 11:30 AM), with live music from 5 to 7 PM. Free entry. Kantipur Colony, Street 7, Nakhipot. Call or WhatsApp:…",
+   "url": "https://katajaam.com/events/B3BedpKQqXYVV0hBhFvp",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Artistic Candle Workshop by Ablaze Studio, Satdobato",
    "start": "2027-01-01T15:00:00+05:45",
    "end": "2027-01-01T15:00:00+05:45",
@@ -2831,6 +3071,36 @@
    "category": "Art & culture",
    "desc": "The Artful Nepal's Vision Board 2027 workshop at Banter, Sanepa: turn your goals for 2027 into a vision board on a 10 x 12 canvas, with stickers and all stationery provided, and take it home. Come solo or with friends. 3:30 PM to 5:30 PM. NPR 1,299 per person. Register through the Google Form in…",
    "url": "https://katajaam.com/events/bIbjjILtHzDfxTcMf1DX",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "New Year Live Music and Bonfire at Rider Ranch, Tabela Nepal, Bhaisepati",
+   "start": "2027-01-01T16:00:00+05:45",
+   "end": "2027-01-01T16:00:00+05:45",
+   "timed": true,
+   "venue": "Rider Ranch Restaurant, inside Tabela Nepal, Magargaun, Bhaisepati, Lalitpur",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Music",
+   "desc": "Live music around a bonfire at Rider Ranch, the restaurant inside the Tabela Nepal horse farm in Bhaisepati. Friday 1 January, 4 PM onwards. Free entry.",
+   "url": "https://katajaam.com/events/01a2c5b9-c61a-7000-945c-0f6e6c0d87a1",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "New Year's Day with DJ Dinace at Kandara Garden, Arubari",
+   "start": "2027-01-01T16:00:00+05:45",
+   "end": "2027-01-01T16:00:00+05:45",
+   "timed": true,
+   "venue": "Kandara Garden, Arubari, Kathmandu",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Music",
+   "desc": "DJ Dinace plays the second of two New Year days at Kandara Garden in Arubari. Friday 1 January, 4 PM onwards. Free entry.",
+   "url": "https://katajaam.com/events/01a2c5ba-cad6-7000-9dd1-b3a1094005df",
    "sources": [
     "katajaam"
    ]
@@ -2906,6 +3176,21 @@
    "category": "Music",
    "desc": "The Anugunj Band plays live on the first evening of 2027 at Regenta Resort in Bhateri, Bharatpur, with a barbecue going alongside. Friday 1 January, 5 PM onwards. Bookings on 9761734454.",
    "url": "https://katajaam.com/events/oOboPJHdpyZNg9zpphoi",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "80s Kids Rock Fever: Bibhor & Antardhyan at Blue Note Cafe, Sanepa",
+   "start": "2027-01-01T17:00:00+05:45",
+   "end": "2027-01-01T17:00:00+05:45",
+   "timed": true,
+   "venue": "Blue Note Cafe, Sanepa, Lalitpur",
+   "city": "Kathmandu",
+   "price": "NPR 1,000",
+   "category": "Family & kids",
+   "desc": "Bibhor & Antardhyan open 2027 with a night of live '80s rock 'n' roll at Blue Note Cafe, Sanepa. Friday 1 January. Gates open at 5 PM, the show runs 7 to 10 PM. NPR 1,000 with one welcome drink (beer, juice or energy drink). Tickets on WhatsApp: 9823248583, 9813432444 or 9768726933.",
+   "url": "https://katajaam.com/events/v8suKvnqE0jeQfwdI3LG",
    "sources": [
     "katajaam"
    ]
@@ -3026,6 +3311,51 @@
    "category": "Music",
    "desc": "An open mic, live music and a bonfire on the first evening of 2027 at Betel in Naxal, with a corner to make your 2027 vision board. Friday 1 January, 6 PM onwards. Free entry; message them for a table.",
    "url": "https://katajaam.com/events/yGhVraQy7PjDcrgUV1v6",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "New Year Mehfil with Indreni Ghazal Band at Mantra, Basantapur",
+   "start": "2027-01-01T18:30:00+05:45",
+   "end": "2027-01-01T18:30:00+05:45",
+   "timed": true,
+   "venue": "Mantra Lounge & Bar, Basantapur Plaza, Kathmandu",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Music",
+   "desc": "Indreni Ghazal Band bring ghazals and poetry to the rooftop at Mantra in Basantapur on the first evening of 2027. Friday 1 January, 6:30 to 9:30 PM. Free entry and free reservations, with limited seating: message @mantraloungebasantapur.",
+   "url": "https://katajaam.com/events/01a2c5ba-008d-7000-b17a-0c4210fc702e",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "New Year's Day with Sohel Khadgi Live at Doko Deli, Jhamsikhel",
+   "start": "2027-01-01T19:00:00+05:45",
+   "end": "2027-01-01T19:00:00+05:45",
+   "timed": true,
+   "venue": "Doko Deli, Jhamsikhel, Lalitpur",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Music",
+   "desc": "Sohel Khadgi sings live at Doko Deli in Jhamsikhel on the first evening of 2027. Friday 1 January, 7 to 10 PM. Reservations: 9801046708.",
+   "url": "https://katajaam.com/events/01a2c5b9-4c90-7000-8cc5-fca7b5041f67",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Suruwat 2027: Jellyroom with Falconix and Funky Rabbit at Bimba, Thamel",
+   "start": "2027-01-01T19:00:00+05:45",
+   "end": "2027-01-01T19:00:00+05:45",
+   "timed": true,
+   "venue": "Bimba Restaurant and Bar, JP Marg, Thamel",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Other",
+   "desc": "Jellyroom takes over Bimba on New Year's Day, with DJs Falconix and Funky Rabbit. Friday 1 January, 7 PM onwards.",
+   "url": "https://katajaam.com/events/01a2c5b9-d51d-7000-8526-723d9ed1cd02",
    "sources": [
     "katajaam"
    ]
@@ -3181,6 +3511,21 @@
    ]
   },
   {
+   "title": "New Year Gathering 2027: Psytrance Night by Psyhakuba at E-55, Thamel",
+   "start": "2027-01-01T21:00:00+05:45",
+   "end": "2027-01-01T21:00:00+05:45",
+   "timed": true,
+   "venue": "E-55 The Dive Bar (above KCS Bar), Thamel",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Art & culture",
+   "desc": "K.Rai, Jatra, Razdien, Acidkiller and Blacc Phantom play a night of psytrance at E-55, above KCS Bar in Thamel, on the first night of 2027. Friday 1 January, 9 PM onwards. Ages 18 and over.",
+   "url": "https://katajaam.com/events/01a2c5ba-0f90-7000-80ea-1a2772dc2075",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Wangden Sherpa & The Cowboys Live at XO Club",
    "start": "2027-01-01T21:00:00+05:45",
    "end": "2027-01-01T21:00:00+05:45",
@@ -3191,6 +3536,21 @@
    "category": "Music",
    "desc": "Wangden Sherpa & The Cowboys play live at XO Club, Thamel, on New Year's Day. The Soul Nepal open the night. Tickets: General NPR 999, Phase 1 NPR 1,299, Phase 2 NPR 1,499, door NPR 2,000. Group tickets: 5 people NPR 4,000, 10 people NPR 7,500, 15 people NPR 10,000. On sale on Khalti and QTickets.…",
    "url": "https://katajaam.com/events/q1yy16ItaUcy6UzXi1v8",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "One Day Tennis Experience at Flash Sports, Budhanilkantha",
+   "start": "2027-01-02T00:00:00+05:45",
+   "end": "2027-01-02T00:00:00+05:45",
+   "timed": false,
+   "venue": "Flash Sports, Chyasundol, Budhanilkantha",
+   "city": "Kathmandu",
+   "price": "NPR 1,000",
+   "category": "Art & culture",
+   "desc": "A one-day introduction to tennis at Flash Tennis Academy in Chyasundol, Budhanilkantha, for people who want to try the game. Saturday 2 January. NPR 1,000, with 16 places. The start time is not announced yet; message @flash_sports10 to book.",
+   "url": "https://katajaam.com/events/01a2c5ba-1cea-7000-b317-ca1b690920f5",
    "sources": [
     "katajaam"
    ]
@@ -3226,15 +3586,30 @@
    ]
   },
   {
+   "title": "ARC 100: 100th Run of Artha Run Club at Garden Project, Bhanimandal",
+   "start": "2027-01-02T06:00:00+05:45",
+   "end": "2027-01-02T06:00:00+05:45",
+   "timed": true,
+   "venue": "Garden Project, Bhanimandal, Lalitpur",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Sports & fitness",
+   "desc": "The club's 100th run and its first of 2027: 5 km together, then 100 free coffees and 100 free croissants, a running shoe giveaway, pop-ups and music. Saturday 2 January. Meet at 6 AM, run at 6:30 AM. Free and open to all ages and paces, just show up.",
+   "url": "https://katajaam.com/events/01a2c5ba-2cb3-7000-90fa-54344de21f1c",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Run the Year 2027: 5K Run by Mero Sports at Sifal Ground",
-   "start": "2027-01-02T06:30:00+05:45",
-   "end": "2027-01-02T06:30:00+05:45",
+   "start": "2027-01-02T06:00:00+05:45",
+   "end": "2027-01-02T06:00:00+05:45",
    "timed": true,
    "venue": "Sifal Ground, Kathmandu",
    "city": "Kathmandu",
    "price": "NPR 400",
    "category": "Sports & fitness",
-   "desc": "Start 2027 with a 5 km run by Mero Sports. Saturday 2 January at Sifal Ground, meet-up at 6:30 AM (their first poster said 6:00). Registration is NPR 400. Runners get a bib, refreshments and a finisher medal, and the top three girls and boys are rewarded.",
+   "desc": "Start 2027 with a 5 km run by Mero Sports. Saturday 2 January at Sifal Ground, meet-up at 6 AM, race start at 7 AM (from their newest post; an earlier one said 6:30). Registration closes Friday 1 January, 4 PM. Contact: 9764378860. Registration is NPR 400. Runners get a bib, refreshments and a…",
    "url": "https://katajaam.com/events/BMVuPG2JU43BMGKtWald",
    "sources": [
     "katajaam"
@@ -3266,6 +3641,21 @@
    "category": "Other",
    "desc": "The Pump's stair challenge: climb 8,848 steps against the clock at High Camp Above & Beyond, Yala Court, Jhamsikhel. Saturday 2 January, reporting at 7 AM. Registration NPR 1,200 (open until 28 December, link in The Pump's bio) includes an event T-shirt and goodie bag; cash prize for the fastest…",
    "url": "https://katajaam.com/events/DBEdC5VXXqGKNuqFH2jU",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "Smart Club Session 887: Public Speaking at King's College, Bijulibazar",
+   "start": "2027-01-02T08:00:00+05:45",
+   "end": "2027-01-02T08:00:00+05:45",
+   "timed": true,
+   "venue": "King's College, Bijulibazar, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Other",
+   "desc": "A Saturday morning of public speaking with Smart Club, a youth-led platform running since 2005. Asim Baral speaks on goal drift in autonomous AI, Kripa Dawadi on why we make New Year's resolutions we know we will break, and Sulav Shrestha takes an impromptu topic. Saturday 2 January, 8 AM.",
+   "url": "https://katajaam.com/events/01a2c5bc-2c53-7000-98dd-34ddcdaa7623",
    "sources": [
     "katajaam"
    ]
@@ -3536,6 +3926,21 @@
    "category": "Art & culture",
    "desc": "An open mic for poems, stories and other writing over tea, run by Karuwa Srijanshil Nepal at Chiya Pirim every Saturday. Read your own or come to listen. Saturday 2 January, 2:30 to 4:30 PM.",
    "url": "https://katajaam.com/events/ddDx9j3AKfJazVOHRTtT",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "The Golden Bond: Live Painting with Sushila Singh at Gallery 108, Durbar Marg",
+   "start": "2027-01-02T15:00:00+05:45",
+   "end": "2027-01-02T15:00:00+05:45",
+   "timed": true,
+   "venue": "Gallery 108, Durbar Marg, Kathmandu",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Art & culture",
+   "desc": "Artist Sushila Singh paints a new work inside her own exhibition at Gallery 108, surrounded by her 108 handcrafted mugs. Drop by, say hello and watch it take shape. Saturday 2 January, 3 PM onwards. Free entry, refreshments available. Questions: 9705801108.",
+   "url": "https://katajaam.com/events/01a2c5be-1ea5-7000-924e-0d0c76ca6355",
    "sources": [
     "katajaam"
    ]
@@ -4246,6 +4651,21 @@
    ]
   },
   {
+   "title": "Run Conquest by Fahh Kit at Carter by Sugar, Thamel",
+   "start": "2027-01-09T00:00:00+05:45",
+   "end": "2027-01-09T00:00:00+05:45",
+   "timed": false,
+   "venue": "Carter by Sugar, Thamel, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Sports & fitness",
+   "desc": "A run with a medal, a T-shirt, games, stalls and a DJ at Carter by Sugar in Thamel, with a launch party at Sugar KTM that is free for runners. Saturday 9 January. The start time, the entry fee and registration are not announced yet: watch @fahhkit.",
+   "url": "https://katajaam.com/events/01a2c5ba-3cb4-7000-98ad-c9f05573580e",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "TEDx Bouddha Intl School: Ten Speakers at Bouddha International School, Gokarneshwor",
    "start": "2027-01-09T00:00:00+05:45",
    "end": "2027-01-09T00:00:00+05:45",
@@ -4601,6 +5021,21 @@
    "category": "Sports & fitness",
    "desc": "Junior players from around Nepal compete in singles, from under-8 to under-18, and doubles. Thursday 14 to Sunday 17 January. Players register on the form or on 9851117476. Match times not announced yet.",
    "url": "https://katajaam.com/events/9iwhvBtsHLz3CvYyzyRd",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
+   "title": "GSSMUN 5.0: Model United Nations at Global School of Science, Mid Baneshwor",
+   "start": "2027-01-15T00:00:00+05:45",
+   "end": "2027-01-17T00:00:00+05:45",
+   "timed": false,
+   "venue": "Global School of Science, Mid Baneshwor, Kathmandu",
+   "city": "Kathmandu",
+   "price": "NPR 3,500",
+   "category": "Other",
+   "desc": "Three days of Model United Nations by the GSS MUN Club: committees, debate and resolutions for student delegates. Friday 15 to Sunday 17 January 2027 at Global School of Science, Mid Baneshwor. Registration is NPR 3,500 per delegate, through the form. Questions: 9765989601 or gssmunclub@gmail.com.",
+   "url": "https://katajaam.com/events/01a2c598-ab9b-7000-aa0e-3f6033e29d3d",
    "sources": [
     "katajaam"
    ]
@@ -5026,6 +5461,21 @@
    ]
   },
   {
+   "title": "KU HackFest 2026",
+   "start": "2027-01-23T09:00:00+05:45",
+   "end": "2027-01-25T09:00:00+05:45",
+   "timed": true,
+   "venue": "Kathmandu University, Dhulikhel, Kavre, Kathmandu",
+   "city": "Kathmandu",
+   "price": "Free",
+   "category": "Talks & tech",
+   "desc": "Make It Happen, Make It Matter. KU HackFest 2026 is a free 48 hour hackathon at Kathmandu University (Jan 23-25, 2027). Build impactful projects across five tracks. No prior experience needed.",
+   "url": "https://katajaam.com/events/nepvents_cmy8z0a3v0004xiwzycu5avy7",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Dapo Flow Workshop with Ojay at Tarebhir, Kathmandu",
    "start": "2027-01-23T11:00:00+05:45",
    "end": "2027-01-23T11:00:00+05:45",
@@ -5312,18 +5762,18 @@
   }
  ],
  "sources": [
-  "https://katajaam.com/events/near-me: 398 events in page data",
-  "https://katajaam.com/events/nepal: 398 events in page data",
-  "https://katajaam.com/events/free-this-week: 45 events in page data",
-  "https://katajaam.com/events/concerts: 116 events in page data",
-  "https://katajaam.com/events/expos-kathmandu: 16 events in page data",
+  "https://katajaam.com/events/near-me: 434 events in page data",
+  "https://katajaam.com/events/nepal: 434 events in page data",
+  "https://katajaam.com/events/free-this-week: 52 events in page data",
+  "https://katajaam.com/events/concerts: 133 events in page data",
+  "https://katajaam.com/events/expos-kathmandu: 17 events in page data",
   "https://katajaam.com/events: 20 events in page data",
-  "https://katajaam.com/events/this-weekend: 101 events in page data",
-  "https://katajaam.com/lalitpur: 76 events in page data",
+  "https://katajaam.com/events/this-weekend: 113 events in page data",
+  "https://katajaam.com/lalitpur: 81 events in page data",
   "https://katajaam.com/bhaktapur: 9 events in page data",
-  "https://katajaam.com/pokhara: 23 events in page data",
-  "https://katajaam.com/dharan: 2 events in page data",
+  "https://katajaam.com/pokhara: 24 events in page data",
+  "https://katajaam.com/dharan: 3 events in page data",
   "https://allevents.in/kathmandu/all: 0 events in page data"
  ],
- "updated": "2026-12-30 00:48 UTC"
+ "updated": "2026-12-30 08:06 UTC"
 }
