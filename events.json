@@ -106,66 +106,6 @@
    ]
   },
   {
-   "title": "Run for Pahiran: Heritage to Culture 5K, Basantapur to Patan",
-   "start": "2027-01-01T07:00:00+05:45",
-   "end": "2027-01-01T07:00:00+05:45",
-   "timed": true,
-   "venue": "Basantapur Durbar Square, Kathmandu",
-   "city": "Kathmandu",
-   "price": "NPR 500",
-   "category": "Sports & fitness",
-   "desc": "A 5 km run in national and cultural dress, from Basantapur Durbar Square to Krishna Mandir in Patan Durbar Square, for National Dress Day and International Nepali Topi Day. Friday 1 January 2027. Report at 6 AM, race starts at 7 AM. Registration NPR 500, online, 300 places. Every finisher gets a…",
-   "url": "https://katajaam.com/events/LY0bPXmfDEaQXdBSy0a9",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "New Year's Day Ride to Shivapuri with Nepal Cycling School",
-   "start": "2027-01-01T08:00:00+05:45",
-   "end": "2027-01-01T08:00:00+05:45",
-   "timed": true,
-   "venue": "Golphutar Skate Park, Golphutar, Kathmandu",
-   "city": "Kathmandu",
-   "price": "",
-   "category": "Sports & fitness",
-   "desc": "Start the year on two wheels: a group ride up to Shivapuri from the Golphutar Skate Park. Friday 1 January, meet at 8 AM sharp, back around noon. Message @nepalcyclingschool with your name and number to join.",
-   "url": "https://katajaam.com/events/01a2cb8c-f25d-7000-8669-7a8d7ffa1e53",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "Move Into the New Year: Movement, Art and Brunch at The Urvin's Garden, Naxal",
-   "start": "2027-01-01T08:30:00+05:45",
-   "end": "2027-01-01T08:30:00+05:45",
-   "timed": true,
-   "venue": "The Urvin's Garden, Naxal, Kathmandu",
-   "city": "Kathmandu",
-   "price": "",
-   "category": "Art & culture",
-   "desc": "A slow first morning of 2027: movement from 8:30 AM, a reflective art session from 9:30, then brunch from 10:45 to 11:45. A tarot reading is included. Friday 1 January, 8:30 AM. Places are limited; book on 9762414076.",
-   "url": "https://katajaam.com/events/0FWOYo0F4UBG6lfSbSRs",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
-   "title": "New Year Sukul Bhoj and Farm Day at Agri Studio, Thecho",
-   "start": "2027-01-01T11:00:00+05:45",
-   "end": "2027-01-01T11:00:00+05:45",
-   "timed": true,
-   "venue": "Agri Studio Nepal, Thecho, Lalitpur",
-   "city": "Kathmandu",
-   "price": "NPR 2,200",
-   "category": "Art & culture",
-   "desc": "Brunch in the garden and a traditional sukul bhoj by the mud house, with strawberry picking, drink making, tree planting, farm animals and painting. Friday 1 January, 11 AM to 5 PM. NPR 2,200 per person. Book on 9851241548.",
-   "url": "https://katajaam.com/events/4aFaz00snDfKk2JojOxS",
-   "sources": [
-    "katajaam"
-   ]
-  },
-  {
    "title": "New Year's Day Brunch with Live Music at Fu Asian Rooftop, Holiday Inn Express Naxal",
    "start": "2027-01-01T12:30:00+05:45",
    "end": "2027-01-01T12:30:00+05:45",
@@ -2866,6 +2806,21 @@
    ]
   },
   {
+   "title": "Samyak Mahadan at Swayambhu Bhuikhel: Back After 22 Years",
+   "start": "2027-01-15T00:00:00+05:45",
+   "end": "2027-01-15T00:00:00+05:45",
+   "timed": false,
+   "venue": "Bhuikhel, Swayambhu, Kathmandu",
+   "city": "Kathmandu",
+   "price": "",
+   "category": "Other",
+   "desc": "The great Buddhist almsgiving ceremony returns to Swayambhu after 22 years, with Dipankara Buddhas carried in from across the valley. Friday 15 January (Magh 1), organized by Kathmandu Metropolitan City. The programme and start time are not announced yet.",
+   "url": "https://katajaam.com/events/01a2cb91-7497-7000-a7c4-0836d2577bd9",
+   "sources": [
+    "katajaam"
+   ]
+  },
+  {
    "title": "Red Bull Everest Women's Volleyball League, Season 3",
    "start": "2027-01-15T00:00:00+05:45",
    "end": "2027-01-24T00:00:00+05:45",
@@ -3827,8 +3782,8 @@
   }
  ],
  "sources": [
-  "https://katajaam.com/events/near-me: 297 events in page data",
-  "https://katajaam.com/events/nepal: 297 events in page data",
+  "https://katajaam.com/events/near-me: 298 events in page data",
+  "https://katajaam.com/events/nepal: 298 events in page data",
   "https://katajaam.com/events/free-this-week: 37 events in page data",
   "https://katajaam.com/events/concerts: 75 events in page data",
   "https://katajaam.com/events/expos-kathmandu: 21 events in page data",
@@ -3840,5 +3795,5 @@
   "https://katajaam.com/dharan: 1 events in page data",
   "https://allevents.in/kathmandu/all: 0 events in page data"
  ],
- "updated": "2027-01-01 00:48 UTC"
+ "updated": "2027-01-01 08:31 UTC"
 }
